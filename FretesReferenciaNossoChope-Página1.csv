@@ -1,0 +1,2105 @@
+id,bairro,cidade,frete
+1,Botafogo,Rio de Janeiro,Grátis
+2,Catete,Rio de Janeiro,Grátis
+4,Cosme Velho,Rio de Janeiro,Grátis
+5,Flamengo,Rio de Janeiro,Grátis
+6,Gávea,Rio de Janeiro,Grátis
+7,Glória,Rio de Janeiro,Grátis
+8,Humaitá,Rio de Janeiro,Grátis
+9,Ipanema,Rio de Janeiro,Grátis
+10,Jardim Botânico,Rio de Janeiro,Grátis
+11,Lagoa,Rio de Janeiro,Grátis
+12,Laranjeiras,Rio de Janeiro,Grátis
+13,Leblon,Rio de Janeiro,Grátis
+14,Leme,Rio de Janeiro,Grátis
+15,São Conrado,Rio de Janeiro,Grátis
+16,Urca,Rio de Janeiro,Grátis
+17,São Cristóvão,Rio de Janeiro,Grátis
+18,Benfica,Rio de Janeiro,Grátis
+19,Caju,Rio de Janeiro,Grátis
+20,Catumbi,Rio de Janeiro,Grátis
+21,Centro,Rio de Janeiro,Grátis
+22,Cidade Nova,Rio de Janeiro,Grátis
+23,Estácio,Rio de Janeiro,Grátis
+24,Gamboa,Rio de Janeiro,Grátis
+25,Lapa,Rio de Janeiro,Grátis
+26,Mangueira,Rio de Janeiro,Grátis
+27,Rio Comprido,Rio de Janeiro,Grátis
+28,Santa Teresa,Rio de Janeiro,Grátis
+29,Santo Cristo,Rio de Janeiro,Grátis
+30,Saúde,Rio de Janeiro,Grátis
+31,Vasco da Gama,Rio de Janeiro,Grátis
+32,Alto da Boa Vista,Rio de Janeiro,Grátis
+33,Andaraí,Rio de Janeiro,Grátis
+34,Grajaú,Rio de Janeiro,Grátis
+35,Maracanã,Rio de Janeiro,Grátis
+36,Praça da Bandeira,Rio de Janeiro,Grátis
+37,Tijuca,Rio de Janeiro,Grátis
+38,Vila Isabel,Rio de Janeiro,Grátis
+42,Deodoro,Rio de Janeiro,Grátis
+43,Del Castilho,Rio de Janeiro,Grátis
+45,Engenho de Dentro,Rio de Janeiro,Grátis
+46,Engenho Novo,Rio de Janeiro,Grátis
+47,Higienópolis,Rio de Janeiro,Grátis
+48,Lins de Vasconcelos,Rio de Janeiro,Grátis
+49,Maria da Graça,Rio de Janeiro,Grátis
+50,Méier,Rio de Janeiro,Grátis
+51,Piedade,Rio de Janeiro,Grátis
+52,Pilares,Rio de Janeiro,Grátis
+53,Riachuelo,Rio de Janeiro,Grátis
+54,Rocha,Rio de Janeiro,Grátis
+55,Sampaio,Rio de Janeiro,Grátis
+56,São Francisco Xavier,Rio de Janeiro,Grátis
+57,Todos os Santos,Rio de Janeiro,Grátis
+58,Bonsucesso,Rio de Janeiro,Grátis
+59,Bancários,Rio de Janeiro,Grátis
+60,Cacuia,Rio de Janeiro,Grátis
+61,Cidade Universitária,Rio de Janeiro,Grátis
+62,Cocotá,Rio de Janeiro,Grátis
+63,Freguesia,Rio de Janeiro,Grátis
+64,Galeão,Rio de Janeiro,Grátis
+65,Jardim Carioca,Rio de Janeiro,Grátis
+66,Jardim Guanabara,Rio de Janeiro,Grátis
+67,Olaria,Rio de Janeiro,Grátis
+68,Pitangueiras,Rio de Janeiro,Grátis
+69,Portuguesa,Rio de Janeiro,Grátis
+70,Praia da Bandeira,Rio de Janeiro,Grátis
+71,Ramos,Rio de Janeiro,Grátis
+72,Ribeira,Rio de Janeiro,Grátis
+73,Tauá,Rio de Janeiro,Grátis
+74,Zumbi,Rio de Janeiro,Grátis
+76,Anchieta,Rio de Janeiro,Grátis
+77,Barros Filho,Rio de Janeiro,Grátis
+78,Bento Ribeiro,Rio de Janeiro,Grátis
+79,Brás de Pina,Rio de Janeiro,Grátis
+80,Campinho,Rio de Janeiro,Grátis
+81,Cavalcanti,Rio de Janeiro,Grátis
+82,Cascadura,Rio de Janeiro,Grátis
+83,Coelho Neto,Rio de Janeiro,Grátis
+84,Colégio,Rio de Janeiro,Grátis
+85,Cordovil,Rio de Janeiro,Grátis
+86,Costa Barros,Rio de Janeiro,Grátis
+87,Engenho da Rainha,Rio de Janeiro,Grátis
+88,Guadalupe,Rio de Janeiro,Grátis
+89,Honório Gurgel,Rio de Janeiro,Grátis
+90,Inhaúma,Rio de Janeiro,Grátis
+91,Irajá,Rio de Janeiro,Grátis
+92,Jardim América,Rio de Janeiro,Grátis
+93,Madureira,Rio de Janeiro,Grátis
+94,Marechal Hermes,Rio de Janeiro,Grátis
+95,Oswaldo Cruz,Rio de Janeiro,Grátis
+96,Parada de Lucas,Rio de Janeiro,Grátis
+97,Parque Anchieta,Rio de Janeiro,Grátis
+98,Parque Colúmbia,Rio de Janeiro,Grátis
+99,Pavuna,Rio de Janeiro,Grátis
+100,Penha,Rio de Janeiro,Grátis
+101,Penha Circular,Rio de Janeiro,Grátis
+102,Quintino Bocaiuva,Rio de Janeiro,Grátis
+103,Ricardo de Albuquerque,Rio de Janeiro,Grátis
+104,Rocha Miranda,Rio de Janeiro,Grátis
+105,Tomás Coelho,Rio de Janeiro,Grátis
+106,Turiaçu,Rio de Janeiro,Grátis
+107,Vaz Lobo,Rio de Janeiro,Grátis
+108,Vicente de Carvalho,Rio de Janeiro,Grátis
+109,Vila Militar,Rio de Janeiro,Grátis
+110,Vila da Penha,Rio de Janeiro,Grátis
+111,Vila Kosmos,Rio de Janeiro,Grátis
+112,Vista Alegre,Rio de Janeiro,Grátis
+113,Ilha do Governador,Rio de Janeiro,Grátis
+114,Recreio dos Bandeirantes,Rio de Janeiro,Grátis
+115,Barra da Tijuca,Rio de Janeiro,Grátis
+116,Jacarépagua,Rio de Janeiro,Grátis
+117,Curicica,Rio de Janeiro,Grátis
+118,Vargem Grande (Z. Oeste),Rio de Janeiro,Grátis
+119,Vargem Pequena,Rio de Janeiro,Grátis
+120,Senador Vasconcelos,Rio de Janeiro,Grátis
+121,Senador Camará,Rio de Janeiro,Grátis
+122,Santíssimo,Rio de Janeiro,Grátis
+123,Itanhangá,Rio de Janeiro,Grátis
+124,Sulacap,Rio de Janeiro,Grátis
+125,Anil,Rio de Janeiro,Grátis
+126,Campo Grande,Rio de Janeiro,Grátis
+127,Realengo,Rio de Janeiro,Grátis
+128,Bangú,Rio de Janeiro,Grátis
+129,Cosmos,Rio de Janeiro,Grátis
+130,Inhoaíba,Rio de Janeiro,Grátis
+131,Santa Cruz,Rio de Janeiro,Grátis
+132,Pedra de Guaratiba,Rio de Janeiro,Grátis
+133,ilha de Guaratiba,Rio de Janeiro,Grátis
+134,Guaratiba,Rio de Janeiro,Grátis
+135,Paciência,Rio de Janeiro,Grátis
+136,Sepetiba,Rio de Janeiro,Grátis
+137,Tanque,Rio de Janeiro,Grátis
+138,Taquara,Rio de Janeiro,Grátis
+139,Padre Miguel,Rio de Janeiro,Grátis
+140,Pechincha,Rio de Janeiro,Grátis
+141,Vila Valqueire,Rio de Janeiro,Grátis
+142,Magalhães Bastos,Rio de Janeiro,Grátis
+143,Jardim Primavera,Rio de Janeiro,Grátis
+144,Itaguaí,Rio de Janeiro,Grátis
+145,Jardim Primavera, Duque de Caxias,Grátis
+146,Jacone,Saquarema, R$ 100
+148,Manu Maoela,Maricá,"R$ 50,00"
+159,Iguabinha,Araruama,Grátis
+160,Bacaxá,Buzios,Grátis
+161,Praia Seca,Arraial do Cabo,Grátis
+162,Icaraí,Niterói,Grátis
+163,Piratininga,Niterói,Grátis
+164,Pendotiba,Niterói,Grátis
+166,Antonina,São Gonçalo,Grátis
+168,Coelho,São Gonçalo,Grátis
+169,Jockey,São Gonçalo,Grátis
+172,Parada Ideal,Guapimirim,Grátis
+173,Citrolandia,Mage,Grátis
+174,Caneca Fina (após ponto final),Guapimirim,Grátis
+175,Vale das Pedrinhas,Guapimirim,Grátis
+176,Suruí,Mage,Grátis
+177,Santo Aleixo,Mage,Grátis
+178,Mauá,Mage,Grátis
+179,Piabetá,Mage,Grátis
+180,Fragoso,Mage,Grátis
+181,Lagoa,Mage,Grátis
+182,Parque Paulista,Mage,Grátis
+183,Barbuda,Mage,Grátis
+187,Jardim Normândia,Volta Redonda,Grátis
+190,Santa Rita,Volta Redonda,Grátis
+191,Santa Cruz,Volta Redonda,Grátis
+192,São Sebastião,Volta Redonda,Grátis
+194,Cerâmica,Volta Redonda,Grátis
+196,Belém,Angra dos Reis,Grátis
+197,Jacuecanga,Angra dos Reis,Grátis
+198,Banqueta,Angra dos Reis,"R$ 30,00"
+199,Ribeira,Angra dos Reis,"R$ 50,00"
+200,Biscaia - ponta leste,Angra dos Reis,"R$ 30,00"
+201,Mombaça - Pontal,Angra dos Reis,"R$ 40,00"
+202,Bracuhy,Angra dos Reis,"R$ 50,00"
+203,Frade,Angra dos Reis,"R$ 60,00"
+204,Mambucaba,Angra dos Reis,"R$ 100,00"
+205,Porto Gallo,Angra dos Reis,"R$ 50,00"
+206,Garatucaia,Angra dos Reis,"R$ 50,00"
+207,Conceição de Jacareí,Angra dos Reis,"R$ 60,00"
+208,Porto Bello,Angra dos Reis,"R$ 60,00"
+209,Mangaratiba,Angra dos Reis,"R$ 100,00"
+210,Ibicuí,Angra dos Reis,Grátis
+211,Praia da Figueira,Angra dos Reis,"R$ 100,00"
+212,Cabore (Paraty),Angra dos Reis,"R$ 100,00"
+213,Centro,Petropolis,Grátis
+214,Bingen,Petropolis,Grátis
+215,Valparaiso,Petropolis,Grátis
+216,Quitandinha,Petropolis,Grátis
+217,Morin,Petropolis,Grátis
+219,Alto Independência,Petropolis,Grátis
+220,Castelânea,Petropolis,Grátis
+221,Siméria,Petropolis,Grátis
+222,Retiro,Petropolis,Grátis
+223,Mosela,Petropolis,Grátis
+224,São Sebastião,Petropolis,Grátis
+225,Vila Manzini,Petropolis,Grátis
+226,Moinho Preto,Petropolis,Grátis
+227,Bataillard,Petropolis,Grátis
+228,João Xavier,Petropolis,Grátis
+230,Duas Pontes,Petropolis,Grátis
+231,Ponte Fone,Petropolis,Grátis
+232,Rocio,Petropolis,"R$ 100,00"
+233,Fazenda Inglesa,Petropolis,"R$ 100,00"
+234,Itamarati,Petropolis,Grátis
+235,Corrêas,Petropolis,Grátis
+236,Nogueira,Petropolis,Grátis
+237,Quissamã,Petropolis,Grátis
+238,Bairro da Glória,Petropolis,Grátis
+239,Centro Itaipava,Petropolis,Grátis
+240,Catubira,Petropolis,Grátis
+241,Benfica,Petropolis,Grátis
+242,Manga Larga,Petropolis,Grátis
+243,Jardim Americano,Petropolis,Grátis
+244,Bonfim,Petropolis,Grátis
+245,Madame Machado,Petropolis,"R$ 100,00"
+246,Vale do Cuiabá,Petropolis,"R$ 100,00"
+247,Centro Pedro do Rio,Petropolis,"R$ 100,00"
+248,Barra Mansa,Petropolis,"R$ 100,00"
+249,Vila Rica,Petropolis,"R$ 100,00"
+250,Centro de Secretário,Petropolis,"R$ 120,00"
+251,Botafogo,Rio de Janeiro,Grátis
+252,Catete,Rio de Janeiro,Grátis
+253,Copacabana,Rio de Janeiro,Grátis
+254,Cosme Velho,Rio de Janeiro,Grátis
+255,Flamengo,Rio de Janeiro,Grátis
+256,Gávea,Rio de Janeiro,Grátis
+257,Glória,Rio de Janeiro,Grátis
+258,Humaitá,Rio de Janeiro,Grátis
+259,Ipanema,Rio de Janeiro,Grátis
+260,Jardim Botânico,Rio de Janeiro,Grátis
+261,Lagoa,Rio de Janeiro,Grátis
+262,Laranjeiras,Rio de Janeiro,Grátis
+263,Leblon,Rio de Janeiro,Grátis
+264,Leme,Rio de Janeiro,Grátis
+265,São Conrado,Rio de Janeiro,Grátis
+266,Urca,Rio de Janeiro,Grátis
+267,São Cristóvão,Rio de Janeiro,Grátis
+268,Benfica,Rio de Janeiro,Grátis
+269,Caju,Rio de Janeiro,Grátis
+270,Catumbi,Rio de Janeiro,Grátis
+271,Centro,Rio de Janeiro,Grátis
+272,Cidade Nova,Rio de Janeiro,Grátis
+273,Estácio,Rio de Janeiro,Grátis
+274,Gamboa,Rio de Janeiro,Grátis
+275,Lapa,Rio de Janeiro,Grátis
+276,Mangueira,Rio de Janeiro,Grátis
+277,Rio Comprido,Rio de Janeiro,Grátis
+278,Santa Teresa,Rio de Janeiro,Grátis
+279,Santo Cristo,Rio de Janeiro,Grátis
+280,Saúde,Rio de Janeiro,Grátis
+281,Vasco da Gama,Rio de Janeiro,Grátis
+282,Alto da Boa Vista,Rio de Janeiro,Grátis
+283,Andaraí,Rio de Janeiro,Grátis
+284,Grajaú,Rio de Janeiro,Grátis
+285,Maracanã,Rio de Janeiro,Grátis
+286,Praça da Bandeira,Rio de Janeiro,Grátis
+287,Tijuca,Rio de Janeiro,Grátis
+288,Vila Isabel,Rio de Janeiro,Grátis
+289,Abolição,Rio de Janeiro,Grátis
+290,Água Santa,Rio de Janeiro,Grátis
+291,Cachambi,Rio de Janeiro,Grátis
+292,Deodoro,Rio de Janeiro,Grátis
+293,Del Castilho,Rio de Janeiro,Grátis
+294,Encantado,Rio de Janeiro,Grátis
+295,Engenho de Dentro,Rio de Janeiro,Grátis
+296,Engenho Novo,Rio de Janeiro,Grátis
+297,Higienópolis,Rio de Janeiro,Grátis
+298,Lins de Vasconcelos,Rio de Janeiro,Grátis
+299,Maria da Graça,Rio de Janeiro,Grátis
+300,Méier,Rio de Janeiro,Grátis
+301,Piedade,Rio de Janeiro,Grátis
+302,Pilares,Rio de Janeiro,Grátis
+303,Riachuelo,Rio de Janeiro,Grátis
+304,Rocha,Rio de Janeiro,Grátis
+305,Sampaio,Rio de Janeiro,Grátis
+306,São Francisco Xavier,Rio de Janeiro,Grátis
+307,Todos os Santos,Rio de Janeiro,Grátis
+308,Bonsucesso,Rio de Janeiro,Grátis
+309,Bancários,Rio de Janeiro,Grátis
+310,Cacuia,Rio de Janeiro,Grátis
+311,Cidade Universitária,Rio de Janeiro,Grátis
+312,Cocotá,Rio de Janeiro,Grátis
+313,Freguesia,Rio de Janeiro,Grátis
+314,Galeão,Rio de Janeiro,Grátis
+315,Jardim Carioca,Rio de Janeiro,Grátis
+316,Jardim Guanabara,Rio de Janeiro,Grátis
+317,Olaria,Rio de Janeiro,Grátis
+318,Pitangueiras,Rio de Janeiro,Grátis
+319,Portuguesa,Rio de Janeiro,Grátis
+320,Praia da Bandeira,Rio de Janeiro,Grátis
+321,Ramos,Rio de Janeiro,Grátis
+322,Ribeira,Rio de Janeiro,Grátis
+323,Tauá,Rio de Janeiro,Grátis
+324,Zumbi,Rio de Janeiro,Grátis
+325,Acari,Rio de Janeiro,Grátis
+326,Anchieta,Rio de Janeiro,Grátis
+327,Barros Filho,Rio de Janeiro,Grátis
+328,Bento Ribeiro,Rio de Janeiro,Grátis
+329,Brás de Pina,Rio de Janeiro,Grátis
+330,Campinho,Rio de Janeiro,Grátis
+331,Cavalcanti,Rio de Janeiro,Grátis
+332,Cascadura,Rio de Janeiro,Grátis
+333,Coelho Neto,Rio de Janeiro,Grátis
+334,Colégio,Rio de Janeiro,Grátis
+335,Cordovil,Rio de Janeiro,Grátis
+336,Costa Barros,Rio de Janeiro,Grátis
+337,Engenho da Rainha,Rio de Janeiro,Grátis
+338,Guadalupe,Rio de Janeiro,Grátis
+339,Honório Gurgel,Rio de Janeiro,Grátis
+340,Inhaúma,Rio de Janeiro,Grátis
+341,Irajá,Rio de Janeiro,Grátis
+342,Jardim América,Rio de Janeiro,Grátis
+343,Madureira,Rio de Janeiro,Grátis
+344,Marechal Hermes,Rio de Janeiro,Grátis
+345,Oswaldo Cruz,Rio de Janeiro,Grátis
+346,Parada de Lucas,Rio de Janeiro,Grátis
+347,Parque Anchieta,Rio de Janeiro,Grátis
+348,Parque Colúmbia,Rio de Janeiro,Grátis
+349,Pavuna,Rio de Janeiro,Grátis
+350,Penha,Rio de Janeiro,Grátis
+351,Penha Circular,Rio de Janeiro,Grátis
+352,Quintino Bocaiuva,Rio de Janeiro,Grátis
+353,Ricardo de Albuquerque,Rio de Janeiro,Grátis
+354,Rocha Miranda,Rio de Janeiro,Grátis
+355,Tomás Coelho,Rio de Janeiro,Grátis
+356,Turiaçu,Rio de Janeiro,Grátis
+357,Vaz Lobo,Rio de Janeiro,Grátis
+358,Vicente de Carvalho,Rio de Janeiro,Grátis
+359,Vila Militar,Rio de Janeiro,Grátis
+360,Vila da Penha,Rio de Janeiro,Grátis
+361,Vila Kosmos,Rio de Janeiro,Grátis
+362,Vista Alegre,Rio de Janeiro,Grátis
+363,Ilha do Governador,Rio de Janeiro,Grátis
+364,Recreio dos Bandeirantes,Rio de Janeiro,Grátis
+365,Barra da Tijuca,Rio de Janeiro,Grátis
+366,Jacarépagua,Rio de Janeiro,Grátis
+367,Curicica,Rio de Janeiro,Grátis
+368,Vargem Grande (Z. Oeste),Rio de Janeiro,Grátis
+369,Vargem Pequena,Rio de Janeiro,Grátis
+370,Senador Vasconcelos,Rio de Janeiro,Grátis
+371,Senador Camará,Rio de Janeiro,Grátis
+372,Santíssimo,Rio de Janeiro,Grátis
+373,Itanhangá,Rio de Janeiro,Grátis
+374,Sulacap,Rio de Janeiro,Grátis
+375,Anil,Rio de Janeiro,Grátis
+376,Campo Grande,Rio de Janeiro,Grátis
+377,Realengo,Rio de Janeiro,Grátis
+378,Bangú,Rio de Janeiro,Grátis
+379,Cosmos,Rio de Janeiro,Grátis
+380,Inhoaíba,Rio de Janeiro,Grátis
+381,Santa Cruz,Rio de Janeiro,Grátis
+382,Pedra de Guaratiba,Rio de Janeiro,Grátis
+383,ilha de Guaratiba,Rio de Janeiro,Grátis
+384,Guaratiba,Rio de Janeiro,Grátis
+385,Paciência,Rio de Janeiro,Grátis
+386,Sepetiba,Rio de Janeiro,Grátis
+387,Tanque,Rio de Janeiro,Grátis
+388,Taquara,Rio de Janeiro,Grátis
+389,Padre Miguel,Rio de Janeiro,Grátis
+390,Pechincha,Rio de Janeiro,Grátis
+391,Vila Valqueire,Rio de Janeiro,Grátis
+392,Magalhães Bastos,Rio de Janeiro,Grátis
+393,Jardim Primavera,Rio de Janeiro,Grátis
+394,Itaguaí,Rio de Janeiro,Grátis
+395,Jardim Primavera, Duque de Caxias,Grátis
+397,Ponta Negra,Maricá,"R$ 90,00"
+399,Pq Nanci,Maricá,"R$ 50,00"
+400,Itapeba,Maricá,"R$ 50,00"
+401,Centro,Maricá,"R$ 65,00"
+402,Condado,Maricá,"R$ 65,00"
+403,Flamengo,Maricá,"R$ 65,00"
+404,Araçatiba,Maricá,"R$ 70,00"
+405,Barra de Maricá,Maricá,"R$ 70,00"
+406,Manoel Rbeiro,Maricá,"R$ 90,00"
+407,Itaipuaçú,Maricá,Grátis
+408,Unamar,Cabo Frio,Grátis
+409,Iguabinha,Araruama,Grátis
+410,Bacaxá,Buzios,Grátis
+411,Praia Seca,Arraial do Cabo,Grátis
+412,Icaraí,Niterói,Grátis
+413,Piratininga,Niterói,Grátis
+414,Pendotiba,Niterói,Grátis
+415,Alcântara,São Gonçalo,Grátis
+416,Antonina,São Gonçalo,Grátis
+417,Centro,São Gonçalo,Grátis
+419,Jockey,São Gonçalo,Grátis
+420,Sacramento,São Gonçalo,Grátis
+421,Camboinhas,Niterói,Grátis
+422,Parada Ideal,Guapimirim,Grátis
+423,Citrolandia,Mage,Grátis
+424,Caneca Fina (após ponto final),Guapimirim,Grátis
+426,Suruí,Mage,Grátis
+427,Santo Aleixo,Mage,Grátis
+428,Mauá,Mage,Grátis
+429,Piabetá,Mage,Grátis
+430,Fragoso,Mage,Grátis
+431,Lagoa,Mage,Grátis
+432,Parque Paulista,Mage,Grátis
+433,Barbuda,Mage,Grátis
+434,Vila Santa Cecília,Volta Redonda,Grátis
+435,Retiro,Volta Redonda,Grátis
+436,Vila Brasília,Volta Redonda,Grátis
+437,Jardim Normândia,Volta Redonda,Grátis
+438,Água Limpa,Volta Redonda,Grátis
+439,São Geraldo,Volta Redonda,Grátis
+440,Santa Rita,Volta Redonda,Grátis
+441,Santa Cruz,Volta Redonda,Grátis
+442,São Sebastião,Volta Redonda,Grátis
+443,Santo Agostinho,Volta Redonda,Grátis
+444,Cerâmica,Volta Redonda,Grátis
+445,Padre Josimo,Volta Redonda,Grátis
+446,Belém,Angra dos Reis,Grátis
+447,Jacuecanga,Angra dos Reis,Grátis
+448,Banqueta,Angra dos Reis,"R$ 30,00"
+449,Ribeira,Angra dos Reis,"R$ 50,00"
+450,Biscaia - ponta leste,Angra dos Reis,"R$ 30,00"
+451,Mombaça - Pontal,Angra dos Reis,"R$ 40,00"
+452,Bracuhy,Angra dos Reis,"R$ 50,00"
+453,Frade,Angra dos Reis,"R$ 60,00"
+454,Mambucaba,Angra dos Reis,"R$ 100,00"
+455,Porto Gallo,Angra dos Reis,"R$ 50,00"
+456,Garatucaia,Angra dos Reis,"R$ 50,00"
+457,Conceição de Jacareí,Angra dos Reis,"R$ 60,00"
+458,Porto Bello,Angra dos Reis,"R$ 60,00"
+459,Mangaratiba,Angra dos Reis,"R$ 100,00"
+460,Ibicuí,Angra dos Reis,Grátis
+461,Praia da Figueira,Angra dos Reis,"R$ 100,00"
+462,Cabore (Paraty),Angra dos Reis,"R$ 100,00"
+463,Centro,Petropolis,Grátis
+464,Bingen,Petropolis,Grátis
+465,Valparaiso,Petropolis,Grátis
+466,Quitandinha,Petropolis,Grátis
+467,Morin,Petropolis,Grátis
+468,Alto da Serra,Petropolis,Grátis
+469,Alto Independência,Petropolis,Grátis
+470,Castelânea,Petropolis,Grátis
+471,Siméria,Petropolis,Grátis
+472,Retiro,Petropolis,Grátis
+473,Mosela,Petropolis,Grátis
+474,São Sebastião,Petropolis,Grátis
+475,Vila Manzini,Petropolis,Grátis
+476,Moinho Preto,Petropolis,Grátis
+477,Bataillard,Petropolis,Grátis
+478,João Xavier,Petropolis,Grátis
+479,24 de maio,Petropolis,Grátis
+480,Duas Pontes,Petropolis,Grátis
+481,Ponte Fone,Petropolis,Grátis
+482,Rocio,Petropolis,"R$ 100,00"
+483,Fazenda Inglesa,Petropolis,"R$ 100,00"
+484,Itamarati,Petropolis,Grátis
+485,Corrêas,Petropolis,Grátis
+486,Nogueira,Petropolis,Grátis
+487,Quissamã,Petropolis,Grátis
+488,Bairro da Glória,Petropolis,Grátis
+489,Centro Itaipava,Petropolis,Grátis
+490,Catubira,Petropolis,Grátis
+491,Benfica,Petropolis,Grátis
+492,Manga Larga,Petropolis,Grátis
+493,Jardim Americano,Petropolis,Grátis
+494,Bonfim,Petropolis,Grátis
+495,Madame Machado,Petropolis,"R$ 100,00"
+496,Vale do Cuiabá,Petropolis,"R$ 100,00"
+497,Centro Pedro do Rio,Petropolis,"R$ 100,00"
+498,Barra Mansa,Petropolis,"R$ 100,00"
+499,Vila Rica,Petropolis,"R$ 100,00"
+500,Centro de Secretário,Petropolis,"R$ 120,00"
+501,Montevidéu,Rio de Janeiro,"R$60,00"
+502,Montevidéu,Nova Iguaçu,"R$60,00"
+503,Adrianópolis,Nova Iguaçu,Grátis
+504,Ambaí,Nova Iguaçu,Grátis
+505,Austin,Nova Iguaçu,Grátis
+506,Bairro Botafogo,Nova Iguaçu,Grátis
+507,Bairro da Luz,Nova Iguaçu,Grátis
+508,Boa Esperança,Nova Iguaçu,Grátis
+509,Cabuçu,Nova Iguaçu,Grátis
+510,Cacuia,Nova Iguaçu,Grátis
+511,Califórnia,Nova Iguaçu,Grátis
+512,Campo Alegre,Nova Iguaçu,Grátis
+513,Caonze (K11),Nova Iguaçu,Grátis
+514,Carlos Sampaio,Nova Iguaçu,Grátis
+515,Carmary,Nova Iguaçu,Grátis
+516,Centro,Nova Iguaçu,Grátis
+517,Cerâmica,Nova Iguaçu,Grátis
+518,Chacrinha,Nova Iguaçu,Grátis
+519,Comendador Soares,Nova Iguaçu,Grátis
+520,Corumbá,Nova Iguaçu,Grátis
+521,Danon,Nova Iguaçu,Grátis
+522,Diana,Nova Iguaçu,Grátis
+523,Engenho Pequeno,Nova Iguaçu,Grátis
+524,Figueiras,Nova Iguaçu,Grátis
+525,Geneciano,Nova Iguaçu,Grátis
+526,Grama,Nova Iguaçu,Grátis
+527,Iguaçu Velho,Nova Iguaçu,Grátis
+528,Inconfidência,Nova Iguaçu,Grátis
+529,Ipiranga,Nova Iguaçu,Grátis
+530,Jardim Alvorada,Nova Iguaçu,Grátis
+531,Jardim Guandu,Nova Iguaçu,Grátis
+532,Jardim Iguaçu,Nova Iguaçu,Grátis
+533,Jardim Nova Era,Nova Iguaçu,Grátis
+534,Jardim Palmares,Nova Iguaçu,Grátis
+535,Jardim Pernambuco,Nova Iguaçu,Grátis
+536,Jardim Tropical,Nova Iguaçu,Grátis
+537,Kennedy,Nova Iguaçu,Grátis
+538,Km 32,Nova Iguaçu,Grátis
+539,Lagoinha,Nova Iguaçu,Grátis
+540,Marapicu,Nova Iguaçu,Grátis
+541,Miguel Couto,Nova Iguaçu,Grátis
+542,Montevidéu,Nova Iguaçu,Grátis
+543,Moquetá,Nova Iguaçu,Grátis
+544,Nova América,Nova Iguaçu,Grátis
+545,Ouro Verde,Nova Iguaçu,Grátis
+546,Palhada,Nova Iguaçu,Grátis
+547,Paraíso,Nova Iguaçu,Grátis
+548,Parque Ambaí,Nova Iguaçu,Grátis
+549,Parque Flora,Nova Iguaçu,Grátis
+550,Ponto Chic,Nova Iguaçu,Grátis
+551,Posse,Nova Iguaçu,Grátis
+552,Prados Verdes,Nova Iguaçu,Grátis
+553,Prata,Nova Iguaçu,Grátis
+554,Rancho Fundo,Nova Iguaçu,Grátis
+555,Rancho Novo,Nova Iguaçu,Grátis
+556,Riachão,Nova Iguaçu,Grátis
+557,Rio D Ouro,Nova Iguaçu,Grátis
+558,Rodilândia,Nova Iguaçu,Grátis
+559,Rosa dos Ventos,Nova Iguaçu,Grátis
+560,Santa Eugênia,Nova Iguaçu,Grátis
+561,Santa Rita,Nova Iguaçu,Grátis
+562,Tinguazinho,Nova Iguaçu,Grátis
+563,Três Corações,Nova Iguaçu,Grátis
+564,Valverde,Nova Iguaçu,Grátis
+565,Viga,Nova Iguaçu,Grátis
+566,Vila de Cava,Nova Iguaçu,Grátis
+567,Vila Guimarães,Nova Iguaçu,Grátis
+568,Vila Nova,Nova Iguaçu,Grátis
+569,Vila Operária,Nova Iguaçu,Grátis
+570,Areal do Taquari,Paraty,Grátis
+571,Bairro de Fátima,Paraty,Grátis
+572,Barra do Corumbê,Paraty,Grátis
+573,Barra Grande,Paraty,Grátis
+574,Boa Vista,Paraty,Grátis
+575,Caboclo,Paraty,Grátis
+576,Caborê,Paraty,Grátis
+577,Cabral,Paraty,Grátis
+578,Canto Azul,Paraty,Grátis
+579,Canto Verde,Paraty,Grátis
+580,Centro Histórico,Paraty,Grátis
+581,Chácara,Paraty,Grátis
+582,Chácara da Saudade,Paraty,Grátis
+583,Chapéu do Sol,Paraty,Grátis
+584,Colônia,Paraty,Grátis
+585,Condado,Paraty,Grátis
+586,Coriscão,Paraty,Grátis
+587,Corisco,Paraty,Grátis
+588,Corisquinho,Paraty,Grátis
+589,Corumbê,Paraty,Grátis
+590,Dom Pedro,Paraty,Grátis
+591,Graúna,Paraty,Grátis
+592,Ilha das Cobras,Paraty,Grátis
+593,Independência,Paraty,Grátis
+594,Iriri,Paraty,Grátis
+595,Jabaquara,Paraty,Grátis
+596,Laranjeiras,Paraty,Grátis
+597,Novo Horizonte,Paraty,Grátis
+598,Pantanal,Paraty,Grátis
+599,Paraty-Mirim,Paraty,Grátis
+600,Parque da Mangueira,Paraty,Grátis
+601,Parque Imperial,Paraty,Grátis
+602,Parque Ipê,Paraty,Grátis
+603,Parque Verde,Paraty,Grátis
+604,Patitiba,Paraty,Grátis
+605,Patrimônio,Paraty,Grátis
+606,Pedras Azuis,Paraty,Grátis
+607,Penha,Paraty,Grátis
+608,Pontal,Paraty,Grátis
+609,Ponte Branca,Paraty,Grátis
+610,Portal das Artes,Paraty,Grátis
+611,Portão de Ferro I,Paraty,Grátis
+612,Portão de Ferro II,Paraty,Grátis
+613,Portão de Ferro III,Paraty,Grátis
+614,Praia Grande,Paraty,Grátis
+615,Princesa Isabel,Paraty,Grátis
+616,Ribeirinho,Paraty,Grátis
+617,Rio Pequeno,Paraty,Grátis
+618,São Gonçalo,Paraty,Grátis
+619,São Roque,Paraty,Grátis
+620,Serraria,Paraty,Grátis
+621,Sertão do Taquari,Paraty,Grátis
+622,Taquari,Paraty,Grátis
+623,Tarituba,Paraty,Grátis
+624,Trindade,Paraty,Grátis
+625,Várzea do Corumbê,Paraty,Grátis
+626,Vila Colonial,Paraty,Grátis
+627,Vila Operária (Mambucaba),Paraty,"R$ 100,00"
+628,Vila Oratório,Paraty,Grátis
+629,Vila Residencial de Mambucaba,Paraty,"R$ 100,00"
+630,Abelhas,Barra Mansa,"R$ 100,00"
+631,Aiuruoca,Barra Mansa,"R$ 100,00"
+632,Ano Bom,Barra Mansa,"R$ 100,00"
+633,Antônio Rocha,Barra Mansa,"R$ 100,00"
+634,Anísio Braz,Barra Mansa,"R$ 100,00"
+635,Apóstolo Paulo,Barra Mansa,"R$ 100,00"
+636,Assunção,Barra Mansa,"R$ 100,00"
+637,Ataulfo de Paiva,Barra Mansa,"R$ 100,00"
+638,Barbará,Barra Mansa,"R$ 100,00"
+639,Bela Vista,Barra Mansa,"R$ 100,00"
+640,Belo Horizonte,Barra Mansa,"R$ 100,00"
+641,Boa Sorte,Barra Mansa,"R$ 100,00"
+642,Boa Vista I,Barra Mansa,"R$ 100,00"
+643,Boa Vista II,Barra Mansa,"R$ 100,00"
+644,Bocaininha,Barra Mansa,"R$ 100,00"
+645,Cajueiro,Barra Mansa,"R$ 100,00"
+646,Cantagalo,Barra Mansa,"R$ 100,00"
+647,Centro,Barra Mansa,"R$ 100,00"
+648,Colônia Santo Antônio,Barra Mansa,"R$ 100,00"
+649,Cotiara,Barra Mansa,"R$ 100,00"
+650,Esperança,Barra Mansa,"R$ 100,00"
+651,Estamparia,Barra Mansa,"R$ 100,00"
+652,Floriano,Barra Mansa,"R$ 100,00"
+653,Getúlio Vargas,Barra Mansa,"R$ 100,00"
+654,Glicério,Barra Mansa,"R$ 100,00"
+655,Goiabal,Barra Mansa,"R$ 100,00"
+656,Jardim Alvorada,Barra Mansa,"R$ 100,00"
+657,Jardim Alice,Barra Mansa,"R$ 100,00"
+658,Jardim América,Barra Mansa,"R$ 100,00"
+659,Jardim Boa Vista,Barra Mansa,"R$ 100,00"
+660,Jardim Central,Barra Mansa,"R$ 100,00"
+661,Jardim Guanabara,Barra Mansa,"R$ 100,00"
+662,Jardim Marilú,Barra Mansa,"R$ 100,00"
+663,Jardim Monique,Barra Mansa,"R$ 100,00"
+664,Jardim Ponte Alta,Barra Mansa,"R$ 100,00"
+665,Jardim Primavera,Barra Mansa,"R$ 100,00"
+666,Jardim Redentor,Barra Mansa,"R$ 100,00"
+667,Jardim Vista Alegre,Barra Mansa,"R$ 100,00"
+668,Km 4 (Quilômetro Quatro),Barra Mansa,"R$ 100,00"
+669,Macuco,Barra Mansa,"R$ 100,00"
+670,Malvinas,Barra Mansa,"R$ 100,00"
+671,Mangueira,Barra Mansa,"R$ 100,00"
+672,Metalúrgico,Barra Mansa,"R$ 100,00"
+673,Minerlândia,Barra Mansa,"R$ 100,00"
+674,Moinho de Vento,Barra Mansa,"R$ 100,00"
+675,Monte Cristo,Barra Mansa,"R$ 100,00"
+676,Morada da Granja I,Barra Mansa,"R$ 100,00"
+677,Morada da Granja II,Barra Mansa,"R$ 100,00"
+678,Nossa Senhora do Amparo,Barra Mansa,"R$ 100,00"
+679,Nova Esperança,Barra Mansa,"R$ 100,00"
+680,Nove de Abril,Barra Mansa,"R$ 100,00"
+681,Paraíso,Barra Mansa,"R$ 100,00"
+682,Piteiras,Barra Mansa,"R$ 100,00"
+683,Ponte Alta,Barra Mansa,"R$ 100,00"
+684,Presidente Dutra,Barra Mansa,"R$ 100,00"
+685,Pombal,Barra Mansa,"R$ 100,00"
+686,Rialto,Barra Mansa,"R$ 100,00"
+687,Residencial Cristo Redentor,Barra Mansa,"R$ 100,00"
+688,Roberto Silveira,Barra Mansa,"R$ 100,00"
+689,Roselândia,Barra Mansa,"R$ 100,00"
+690,Roselândia II,Barra Mansa,"R$ 100,00"
+691,Santa Clara,Barra Mansa,"R$ 100,00"
+692,Santa Inês,Barra Mansa,"R$ 100,00"
+693,Santa Izabel,Barra Mansa,"R$ 100,00"
+694,Santa Lúcia,Barra Mansa,"R$ 100,00"
+695,Santa Maria II,Barra Mansa,"R$ 100,00"
+696,Santa Rita de Cássia,Barra Mansa,"R$ 100,00"
+697,Santa Rosa,Barra Mansa,"R$ 100,00"
+698,Saudade,Barra Mansa,"R$ 100,00"
+699,Siderlândia,Barra Mansa,"R$ 100,00"
+700,São Carlos,Barra Mansa,"R$ 100,00"
+701,São Domingos,Barra Mansa,"R$ 100,00"
+702,São Francisco de Assis,Barra Mansa,"R$ 100,00"
+703,São Genaro,Barra Mansa,"R$ 100,00"
+704,São Judas Tadeu,Barra Mansa,"R$ 100,00"
+705,São Luiz,Barra Mansa,"R$ 100,00"
+706,São Paulo,Barra Mansa,"R$ 100,00"
+707,São Pedro,Barra Mansa,"R$ 100,00"
+708,São Sebastião,Barra Mansa,"R$ 100,00"
+709,São Silvestre,Barra Mansa,"R$ 100,00"
+710,São Vicente,Barra Mansa,"R$ 100,00"
+711,Vale do Paraíba,Barra Mansa,"R$ 100,00"
+712,Verbo Divino,Barra Mansa,"R$ 100,00"
+713,Vila Brígida,Barra Mansa,"R$ 100,00"
+714,Vila Coringa,Barra Mansa,"R$ 100,00"
+715,Vila Elmira,Barra Mansa,"R$ 100,00"
+716,Vila Independência,Barra Mansa,"R$ 100,00"
+717,Vila Maria,Barra Mansa,"R$ 100,00"
+718,Vila Nova,Barra Mansa,"R$ 100,00"
+719,Vila Orlandélia,Barra Mansa,"R$ 100,00"
+720,Vila Principal,Barra Mansa,"R$ 100,00"
+721,Vila Ursulino,Barra Mansa,"R$ 100,00"
+722,Vista Bela,Barra Mansa,"R$ 100,00"
+723,Vista Alegre,Barra Mansa,"R$ 100,00"
+724,Três Poços,Pinheiral,"R$ 100,00"
+725,Parque Maíra,Pinheiral,"R$ 100,00"
+726,Parque Industrial,Pinheiral,"R$ 100,00"
+727,Pôr do Sol,Pinheiral,"R$ 100,00"
+728,Planalto do Sol,Pinheiral,"R$ 100,00"
+729,Varjão,Pinheiral,"R$ 100,00"
+730,São Jorge,Pinheiral,"R$ 100,00"
+731,Vale do Sol,Pinheiral,"R$ 100,00"
+732,Jardim Bela Vista,Pinheiral,"R$ 100,00"
+733,Vale dos Pinheiros,Pinheiral,"R$ 100,00"
+734,Jardim dos Pinhais,Pinheiral,"R$ 100,00"
+735,Jardim Palmeiras,Pinheiral,"R$ 100,00"
+736,Palmeiras,Pinheiral,"R$ 100,00"
+737,Rolamão,Pinheiral,"R$ 100,00"
+738,Centro,Pinheiral,"R$ 100,00"
+739,Vale do Cruzeiro,Pinheiral,"R$ 100,00"
+740,Cruzeiro I,Pinheiral,"R$ 100,00"
+741,Cruzeiro II,Pinheiral,"R$ 100,00"
+742,Ipê,Pinheiral,"R$ 100,00"
+743,Oriente,Pinheiral,"R$ 100,00"
+744,Chalet,Pinheiral,"R$ 100,00"
+745,Paraíso,Pinheiral,"R$ 100,00"
+746,Colina,Pinheiral,"R$ 100,00"
+747,Posto Zootécnico,Pinheiral,"R$ 100,00"
+748,Vale Verde,Pinheiral,"R$ 100,00"
+749,Abraãozinho,Angra dos Reis,Grátis
+750,Água Santa,Angra dos Reis,Grátis
+751,Araçatiba,Angra dos Reis,Grátis
+752,Areal,Angra dos Reis,Grátis
+753,Ariró,Angra dos Reis,Grátis
+754,Aventureiro,Angra dos Reis,Grátis
+755,Balneário,Angra dos Reis,Grátis
+756,Bananal,Angra dos Reis,Grátis
+757,Bonfim,Angra dos Reis,Grátis
+758,Caetés,Angra dos Reis,Grátis
+759,Caieira,Angra dos Reis,Grátis
+760,Camorim,Angra dos Reis,Grátis
+761,Camorim Pequeno,Angra dos Reis,Grátis
+762,Campo Belo,Angra dos Reis,Grátis
+763,Centro,Angra dos Reis,Grátis
+764,Cidade da Bíblia,Angra dos Reis,Grátis
+765,Colégio Naval,Angra dos Reis,Grátis
+766,Dois Rios,Angra dos Reis,Grátis
+767,Divinéia,Angra dos Reis,Grátis
+768,Encruzo da Enseada,Angra dos Reis,Grátis
+769,Enseada,Angra dos Reis,Grátis
+770,Enseada das Estrelas,Angra dos Reis,Grátis
+771,Enseada das Palmas,Angra dos Reis,Grátis
+772,Enseada do Sítio Forte,Angra dos Reis,Grátis
+773,Freguesia de Santana,Angra dos Reis,Grátis
+774,Gamboa do Belém,Angra dos Reis,Grátis
+775,Gamboa do Bracuí,Angra dos Reis,Grátis
+776,Grataú,Angra dos Reis,Grátis
+777,Guaxuma,Angra dos Reis,Grátis
+778,Ilha da Barra,Angra dos Reis,Grátis
+779,Ilha da Gipóia,Angra dos Reis,Grátis
+780,Ilha do Jorge,Angra dos Reis,Grátis
+781,Itanema,Angra dos Reis,Grátis
+782,Jacuacanga,Angra dos Reis,Grátis
+783,Japuíba,Angra dos Reis,Grátis
+784,Lambicada,Angra dos Reis,Grátis
+785,Lopes Mendes,Angra dos Reis,Grátis
+786,Maciéis,Angra dos Reis,Grátis
+787,Marinas,Angra dos Reis,Grátis
+788,Matariz,Angra dos Reis,Grátis
+789,Monsuaba,Angra dos Reis,Grátis
+790,Morro da Cruz,Angra dos Reis,Grátis
+791,Morro da Glória,Angra dos Reis,Grátis
+792,Morro do Bulé,Angra dos Reis,Grátis
+793,Morro do Moreno,Angra dos Reis,Grátis
+794,Nova Angra,Angra dos Reis,Grátis
+795,Parnaioca,Angra dos Reis,Grátis
+796,Paraíso,Angra dos Reis,Grátis
+797,Parque Belém,Angra dos Reis,Grátis
+798,Parque Mambucaba,Angra dos Reis,"R$ 100,00"
+799,Parque das Palmeiras,Angra dos Reis,Grátis
+800,Parque Perequê,Angra dos Reis,R$ 100
+801,Piraquara,Angra dos Reis,Grátis
+802,Ponta da Cruz,Angra dos Reis,Grátis
+803,Ponta dos Castelhanos,Angra dos Reis,Grátis
+804,Ponta do Partido,Angra dos Reis,Grátis
+805,Ponta do Sapé,Angra dos Reis,Grátis
+806,Pontal,Angra dos Reis,Grátis
+807,Pontaleste,Angra dos Reis,Grátis
+808,Porto Frade,Angra dos Reis,Grátis
+809,Praia Brava,Angra dos Reis,Grátis
+810,Praia da Chácara,Angra dos Reis,Grátis
+811,Praia da Longa,Angra dos Reis,Grátis
+812,Praia das Goiabas,Angra dos Reis,Grátis
+813,Praia do Anil,Angra dos Reis,Grátis
+814,Praia do Jardim,Angra dos Reis,Grátis
+815,Praia do Machado,Angra dos Reis,Grátis
+816,Praia do Recife,Angra dos Reis,Grátis
+817,Praia Grande,Angra dos Reis,Grátis
+818,Praia Vermelha,Angra dos Reis,Grátis
+819,Praia Vermelha da Ilha Grande,Angra dos Reis,Grátis
+820,Provetá,Angra dos Reis,Grátis
+821,Reserva Indígena,Angra dos Reis,Grátis
+822,Retiro,Angra dos Reis,Grátis
+823,Santa Rita do Bracuí,Angra dos Reis,Grátis
+824,Serra D'água,Angra dos Reis,R$ 100
+825,Sertão de Itanema,Angra dos Reis,Grátis
+826,Sertão de Mambucaba,Angra dos Reis,"R$ 100,00"
+827,Sertão do Bracuí,Angra dos Reis,Grátis
+828,São Bento,Angra dos Reis,Grátis
+829,Tanguá,Angra dos Reis,Grátis
+830,Terminal da Petrobrás,Angra dos Reis,Grátis
+831,Usina Nuclear,Angra dos Reis,Grátis
+832,Vila da Petrobrás,Angra dos Reis,Grátis
+833,Vila do Abraão,Angra dos Reis,Grátis
+834,Vila dos Pescadores,Angra dos Reis,Grátis
+835,Vila Nova,Angra dos Reis,Grátis
+836,Vila Velha,Angra dos Reis,Grátis
+837,Village Jacuacanga,Angra dos Reis,Grátis
+838,Zungu,Angra dos Reis,R$ 100
+839,Centro,Arraial do Cabo,Grátis
+840,Figueira,Arraial do Cabo,Grátis
+841,Macedônia,Arraial do Cabo,Grátis
+842,Monte Alto,Arraial do Cabo,Grátis
+843,Praia dos Anjos,Arraial do Cabo,Grátis
+844,Praia Grande,Arraial do Cabo,Grátis
+845,Prainha,Arraial do Cabo,Grátis
+846,Pernambuca,Arraial do Cabo,Grátis
+847,Sabiá,Arraial do Cabo,Grátis
+848,Pitangueiras,Arraial do Cabo,Grátis
+849,Sítio,Arraial do Cabo,Grátis
+850,Canaã,Arraial do Cabo,Grátis
+851,Baleia,Arraial do Cabo,Grátis
+852,Agostinho Porto,São João do Meriti,Grátis
+853,Centro,São João do Meriti,Grátis
+854,Coelho da Rocha,São João do Meriti,Grátis
+855,Éden,São João do Meriti,Grátis
+856,Engenheiro Belford,São João do Meriti,Grátis
+857,Grande Rio,São João do Meriti,Grátis
+858,Jardim Íris,São João do Meriti,Grátis
+859,Jardim Meriti,São João do Meriti,Grátis
+860,Jardim Metrópole,São João do Meriti,Grátis
+861,Jardim Santo Antônio,São João do Meriti,Grátis
+862,Jardim Sumaré,São João do Meriti,Grátis
+863,Parque Alian,São João do Meriti,Grátis
+864,Parque Analândia,São João do Meriti,Grátis
+865,Parque Araruama,São João do Meriti,Grátis
+866,Parque Novo Rio,São João do Meriti,Grátis
+867,Parque Tietê,São João do Meriti,Grátis
+868,São Mateus,São João do Meriti,Grátis
+869,Tomazinho,São João do Meriti,Grátis
+870,Venda Velha,São João do Meriti,Grátis
+871,Vila Norma,São João do Meriti,Grátis
+872,Vila Rosali,São João do Meriti,Grátis
+873,Vila Santo Antônio,São João do Meriti,Grátis
+874,Vila São José,São João do Meriti,Grátis
+875,Vila São João,São João do Meriti,Grátis
+876,Vila Tiradentes,São João do Meriti,Grátis
+877,Vilar dos Teles,São João do Meriti,Grátis
+878,Bairro da Mina,Nilópolis,Grátis
+879,Cabral,Nilópolis,Grátis
+880,Cabuís,Nilópolis,Grátis
+881,Centro,Nilópolis,Grátis
+882,Frigorífico,Nilópolis,Grátis
+883,Manoel Reis,Nilópolis,Grátis
+884,Nova Cidade,Nilópolis,Grátis
+885,Novo Horizonte,Nilópolis,Grátis
+886,Nossa Senhora de Fátima,Nilópolis,Grátis
+887,Olinda,Nilópolis,Grátis
+888,Paiol de Pólvora,Nilópolis,Grátis
+889,Santos Dumont,Nilópolis,Grátis
+890,Tropical,Nilópolis,Grátis
+891,Alto Uruguai,Mesquita,Grátis
+892,Banco de Areia,Mesquita,Grátis
+893,Bairro Industrial,Mesquita,Grátis
+894,BNH,Mesquita,Grátis
+895,Centro,Mesquita,Grátis
+896,Chatuba,Mesquita,Grátis
+897,Coreia,Mesquita,Grátis
+898,Cosmorama,Mesquita,Grátis
+899,Cruzeiro do Sul,Mesquita,Grátis
+900,Edson Passos,Mesquita,Grátis
+901,Jacutinga,Mesquita,Grátis
+902,Presidente Juscelino,Mesquita,Grátis
+903,Rocha Sobrinho,Mesquita,Grátis
+904,Santa Teresinha,Mesquita,Grátis
+905,Santo Elias,Mesquita,Grátis
+906,Vila Emil,Mesquita,Grátis
+907,Vila Norma,Mesquita,Grátis
+908,Belmonte,Queimados,Grátis
+909,Campo da Banha,Queimados,Grátis
+910,Carmo,Queimados,Grátis
+911,Centro,Queimados,Grátis
+912,Coimbra,Queimados,Grátis
+913,Fanchem,Queimados,Grátis
+914,Flesmam,Queimados,Grátis
+915,Glória,Queimados,Grátis
+916,Granja Alzira,Queimados,Grátis
+917,Granja Rosalina,Queimados,Grátis
+918,Inconfidência,Queimados,Grátis
+919,Jaqueira,Queimados,Grátis
+920,Jardim Alzira,Queimados,Grátis
+921,Jardim da Fonte,Queimados,Grátis
+922,Jardim Guanabara,Queimados,Grátis
+923,Jardim Queimados,Queimados,Grátis
+924,Jardim Tri-Campeão,Queimados,Grátis
+925,Morro da Paz,Queimados,Grátis
+926,Meu Ranchinho,Queimados,Grátis
+927,Nova Cidade,Queimados,Grátis
+928,Novo Eldorado,Queimados,Grátis
+929,Nossa Senhora da Glória,Queimados,Grátis
+930,Nossa Senhora de Fátima,Queimados,Grátis
+931,Nossa Senhora do Rosário,Queimados,Grátis
+932,Paraíso,Queimados,Grátis
+933,Parque Eldorado,Queimados,Grátis
+934,Parque Santiago,Queimados,Grátis
+935,Parque Valdariosa,Queimados,Grátis
+936,Pau da Forca,Queimados,Grátis
+937,Pedreira,Queimados,Grátis
+938,Penápolis,Queimados,Grátis
+939,Ponte Preta,Queimados,Grátis
+940,Posteação,Queimados,Grátis
+941,Riachão,Queimados,Grátis
+942,Rio D Ouro,Queimados,Grátis
+943,Santa Rosa,Queimados,Grátis
+944,Santo Expedito,Queimados,Grátis
+945,São Bartolomeu,Queimados,Grátis
+946,São Cristóvão,Queimados,Grátis
+947,São Francisco,Queimados,Grátis
+948,São Humberto,Queimados,Grátis
+949,São Manuel,Queimados,Grátis
+950,São Miguel,Queimados,Grátis
+951,São Roque,Queimados,Grátis
+952,Sion,Queimados,Grátis
+953,Três Fontes,Queimados,Grátis
+954,Tri-Campeão,Queimados,Grátis
+955,Tripaseca,Queimados,Grátis
+956,Vale Ouro,Queimados,Grátis
+957,Vila Americana,Queimados,Grátis
+958,Vila das Mangueiras,Queimados,Grátis
+959,Vila das Porteiras,Queimados,Grátis
+960,Vila do Tinguá,Queimados,Grátis
+961,Vila Dona Branca,Queimados,Grátis
+962,Vila Guimarães,Queimados,Grátis
+963,Vila Nancy,Queimados,Grátis
+964,Vila Nascente,Queimados,Grátis
+965,Vila São João,Queimados,Grátis
+966,Vila Tarumã,Queimados,Grátis
+967,Vista Alegre,Queimados,Grátis
+968,Boa Esperança,Seropédica,Grátis
+969,Cabral,Seropédica,Grátis
+970,Campo Lindo,Seropédica,Grátis
+971,Canto do Rio,Seropédica,Grátis
+972,Carretão,Seropédica,Grátis
+973,Centro,Seropédica,Grátis
+974,Chaperó,Seropédica,Grátis
+975,Ecologia,Seropédica,Grátis
+976,Fazenda Caxias,Seropédica,Grátis
+977,INCRA,Seropédica,Grátis
+978,Jardim Maracanã,Seropédica,Grátis
+979,Jardins,Seropédica,Grátis
+980,Nazareth,Seropédica,Grátis
+981,Parque Jacimar,Seropédica,Grátis
+982,Piranema,Seropédica,Grátis
+983,Santa Alice,Seropédica,Grátis
+984,Santa Sofia,Seropédica,Grátis
+985,São Miguel,Seropédica,Grátis
+986,UFRRJ,Seropédica,Grátis
+987,Alto da Boa Vista,Araruama,Grátis
+988,Areal,Araruama,Grátis
+989,Atlântico,Araruama,Grátis
+990,Aurora,Araruama,Grátis
+991,Balneário,Araruama,Grátis
+992,Bananeiras,Araruama,Grátis
+993,Boa Perna,Araruama,Grátis
+994,Canal,Araruama,Grátis
+995,Centro,Araruama,Grátis
+996,Cerâmica,Araruama,Grátis
+997,Clube dos Engenheiros,Araruama,Grátis
+998,Coqueiral,Araruama,Grátis
+999,Fazendinha,Araruama,Grátis
+1000,Fonte Limpa,Araruama,Grátis
+1001,Haway,Araruama,Grátis
+1002,Hospício,Araruama,Grátis
+1003,Itatiquara,Araruama,Grátis
+1004,Japão,Araruama,Grátis
+1005,Jardim Califórnia,Araruama,Grátis
+1006,Jardim São Paulo,Araruama,Grátis
+1007,Lagoinha,Araruama,Grátis
+1008,Marrecas,Araruama,Grátis
+1009,Monte Belo,Araruama,Grátis
+1010,Monteiro,Araruama,Grátis
+1011,Morro Grande,Araruama,Grátis
+1012,Morro Moreno,Araruama,Grátis
+1013,Norival Carvalho,Araruama,Grátis
+1014,Nossa Senhora de Nazareth,Araruama,Grátis
+1015,Novo Horizonte,Araruama,Grátis
+1016,Outeiro,Araruama,Grátis
+1017,Palmeiras,Araruama,Grátis
+1018,Paracatu,Araruama,Grátis
+1019,Paraty,Araruama,Grátis
+1020,Parque das Acácias,Araruama,Grátis
+1021,Parque Hotel,Araruama,Grátis
+1022,Parque Mataruna,Araruama,Grátis
+1023,Pernambuca,Araruama,Grátis
+1024,Picada,Araruama,Grátis
+1025,Ponta do Capim,Araruama,Grátis
+1026,Ponte dos Leites,Araruama,Grátis
+1027,Pontinha,Araruama,Grátis
+1028,Praça da Bandeira,Araruama,Grátis
+1029,Praia Seca,Araruama,Grátis
+1030,Regamé,Araruama,Grátis
+1031,Reserva,Araruama,Grátis
+1032,Rio do Limão,Araruama,Grátis
+1033,Salinas,Araruama,Grátis
+1034,Santana,Araruama,Grátis
+1035,São Vicente de Paula,Araruama,Grátis
+1036,Solar,Araruama,Grátis
+1037,Tomé,Araruama,Grátis
+1038,Três Vendas,Araruama,Grátis
+1039,Veneza,Araruama,Grátis
+1040,Viaduto,Araruama,Grátis
+1041,Vila Canaã,Araruama,Grátis
+1042,Vila Capri,Araruama,Grátis
+1043,Vila Cássia,Araruama,Grátis
+1044,XV de Novembro,Araruama,Grátis
+1045,Albatroz,Búzios,Grátis
+1046,Alto da Marina,Búzios,Grátis
+1047,Alto de Búzios,Búzios,Grátis
+1048,Armação,Búzios,Grátis
+1049,Arpoador,Búzios,Grátis
+1050,Baía Formosa,Búzios,Grátis
+1051,Bosque de Geribá,Búzios,Grátis
+1052,Brava,Búzios,Grátis
+1053,Canto,Búzios,Grátis
+1054,Capão,Búzios,Grátis
+1055,Caravelas,Búzios,Grátis
+1056,Cem Braças,Búzios,Grátis
+1057,Centro,Búzios,Grátis
+1058,Enseada do Gancho,Búzios,Grátis
+1059,Ferradura,Búzios,Grátis
+1060,Ferradurinha,Búzios,Grátis
+1061,Forno,Búzios,Grátis
+1062,Geribá,Búzios,Grátis
+1063,Golfe,Búzios,Grátis
+1064,Humaitá,Búzios,Grátis
+1065,João Fernandes,Búzios,Grátis
+1066,José Gonçalves,Búzios,Grátis
+1067,Malhada,Búzios,Grátis
+1068,Manguinhos,Búzios,Grátis
+1069,Marina,Búzios,Grátis
+1070,Ossos,Búzios,Grátis
+1071,Portal da Ferradura,Búzios,Grátis
+1072,Praia Rasa,Búzios,Grátis
+1073,Rasa,Búzios,Grátis
+1074,São José,Búzios,Grátis
+1075,Tartaruga,Búzios,Grátis
+1076,Tucuns,Búzios,Grátis
+1077,Vila Caranga,Búzios,Grátis
+1078,Vila Verde,Búzios,Grátis
+1079,Aeroporto,Cabo Frio,Grátis
+1080,Agrisa,Cabo Frio,Grátis
+1081,Algodoal,Cabo Frio,Grátis
+1082,Aquarius,Cabo Frio,Grátis
+1083,Assunção,Cabo Frio,Grátis
+1084,Boca do Mato,Cabo Frio,Grátis
+1085,Bosque de Cabo Frio,Cabo Frio,Grátis
+1086,Bosque do Peró,Cabo Frio,Grátis
+1087,Botafogo,Cabo Frio,Grátis
+1088,Braga,Cabo Frio,Grátis
+1089,Cajueiro,Cabo Frio,Grátis
+1090,Caminho Verde,Cabo Frio,Grátis
+1091,Caminho de Búzios,Cabo Frio,Grátis
+1092,Campos Novos,Cabo Frio,Grátis
+1093,Canto do Forte,Cabo Frio,Grátis
+1094,Centro,Cabo Frio,Grátis
+1095,Centro Hípico,Cabo Frio,Grátis
+1096,Colinas do Peró,Cabo Frio,Grátis
+1097,Costa do Peró,Cabo Frio,Grátis
+1098,Célula Mater,Cabo Frio,Grátis
+1099,Dunas,Cabo Frio,Grátis
+1100,Dunas do Peró,Cabo Frio,Grátis
+1101,Estação das Garças,Cabo Frio,Grátis
+1102,Florestinha,Cabo Frio,Grátis
+1103,Foguete,Cabo Frio,Grátis
+1104,Gamboa,Cabo Frio,Grátis
+1105,Gargoá,Cabo Frio,Grátis
+1106,Guarani,Cabo Frio,Grátis
+1107,Guriri,Cabo Frio,Grátis
+1108,Ilha da Conceição,Cabo Frio,Grátis
+1109,Ilha da Draga,Cabo Frio,Grátis
+1110,Ilha do Anjo,Cabo Frio,Grátis
+1111,Itajuru,Cabo Frio,Grátis
+1112,Jacaré,Cabo Frio,Grátis
+1113,Jardim Caiçara,Cabo Frio,Grátis
+1114,Jardim Esperança,Cabo Frio,Grátis
+1115,Jardim Excelsior,Cabo Frio,Grátis
+1116,Jardim Flamboyant,Cabo Frio,Grátis
+1117,Jardim Nautilus,Cabo Frio,Grátis
+1118,Jardim Olinda,Cabo Frio,Grátis
+1119,Jardim Peró,Cabo Frio,Grátis
+1120,Long Beach,Cabo Frio,Grátis
+1121,Manoel Corrêa,Cabo Frio,Grátis
+1122,Maria Joaquina,Cabo Frio,Grátis
+1123,Marlin,Cabo Frio,Grátis
+1124,Monte Alegre,Cabo Frio,Grátis
+1125,Monte Carlo,Cabo Frio,Grátis
+1126,Novo Portinho,Cabo Frio,Grátis
+1127,Nova Califórnia,Cabo Frio,Grátis
+1128,Nova Cabo Frio,Cabo Frio,Grátis
+1129,Ogiva,Cabo Frio,Grátis
+1130,Orla 500,Cabo Frio,Grátis
+1131,Palmeiras,Cabo Frio,Grátis
+1132,Parque Burle,Cabo Frio,Grátis
+1133,Parque Eldorado,Cabo Frio,Grátis
+1134,Parque Veneza,Cabo Frio,Grátis
+1135,Passagem,Cabo Frio,Grátis
+1136,Peró,Cabo Frio,Grátis
+1137,Perynas,Cabo Frio,Grátis
+1138,Pontal do Peró,Cabo Frio,Grátis
+1139,Portinho,Cabo Frio,Grátis
+1140,Porto do Carro,Cabo Frio,Grátis
+1141,Porto do Sol,Cabo Frio,Grátis
+1142,Praia do Siqueira,Cabo Frio,Grátis
+1143,Recanto das Dunas,Cabo Frio,Grátis
+1144,Reserva do Peró,Cabo Frio,Grátis
+1145,Reserva Militar,Cabo Frio,Grátis
+1146,Samburá,Cabo Frio,Grátis
+1147,Santa Margarida,Cabo Frio,Grátis
+1148,Santo Antônio,Cabo Frio,Grátis
+1149,São Bento,Cabo Frio,Grátis
+1150,São Cristóvão,Cabo Frio,Grátis
+1151,São Francisco,Cabo Frio,Grátis
+1152,São Jacinto,Cabo Frio,Grátis
+1153,Sossego,Cabo Frio,Grátis
+1154,Tangará,Cabo Frio,Grátis
+1155,Terramar,Cabo Frio,Grátis
+1156,Unamar,Cabo Frio,Grátis
+1157,Vila Nova,Cabo Frio,Grátis
+1158,Vila do Ar,Cabo Frio,Grátis
+1159,Vila do Sol,Cabo Frio,Grátis
+1160,Ville Blanche,Cabo Frio,Grátis
+1161,Vista Alegre,Cabo Frio,Grátis
+1162,Viva Mar,Cabo Frio,Grátis
+1163,Verão Vermelho,Cabo Frio,Grátis
+1164,Andorinhas,Iguaba Grande,Grátis
+1165,Arrastão das Pedras,Iguaba Grande,Grátis
+1166,Boa Vista,Iguaba Grande,Grátis
+1167,Canellas City,Iguaba Grande,Grátis
+1168,Capivara,Iguaba Grande,Grátis
+1169,Centro,Iguaba Grande,Grátis
+1170,Cidade Nova,Iguaba Grande,Grátis
+1171,Coqueiros,Iguaba Grande,Grátis
+1172,Estação,Iguaba Grande,Grátis
+1173,Igarapiapunha,Iguaba Grande,Grátis
+1174,Iguaba Pequena,Iguaba Grande,Grátis
+1175,Iguabela,Iguaba Grande,Grátis
+1176,Jardim Solares,Iguaba Grande,Grátis
+1177,Laguna Azul,Iguaba Grande,Grátis
+1178,Nova Iguaba,Iguaba Grande,Grátis
+1179,Parque dos Desejos,Iguaba Grande,Grátis
+1180,Parque Tamariz,Iguaba Grande,Grátis
+1181,Pedreira,Iguaba Grande,Grátis
+1182,Sapeatiba-Mirim,Iguaba Grande,Grátis
+1183,Sopotó,Iguaba Grande,Grátis
+1184,São Miguel,Iguaba Grande,Grátis
+1185,Ubás,Iguaba Grande,Grátis
+1186,União,Iguaba Grande,Grátis
+1187,Vila Nova,Iguaba Grande,Grátis
+1188,Alecrim,São Pedro da Aldeia,Grátis
+1189,Área Rural de São Pedro da Aldeia,São Pedro da Aldeia,Grátis
+1190,Baixo Grande,São Pedro da Aldeia,Grátis
+1191,Baleia,São Pedro da Aldeia,Grátis
+1192,Balneário das Conchas,São Pedro da Aldeia,Grátis
+1193,Balneário São Pedro,São Pedro da Aldeia,Grátis
+1194,Balneário São Pedro I,São Pedro da Aldeia,Grátis
+1195,Balneário São Pedro II,São Pedro da Aldeia,Grátis
+1196,Base Aero Naval,São Pedro da Aldeia,Grátis
+1197,Bela Vista,São Pedro da Aldeia,Grátis
+1198,Boa Vista,São Pedro da Aldeia,Grátis
+1199,Boqueirão,São Pedro da Aldeia,Grátis
+1200,Botafogo,São Pedro da Aldeia,Grátis
+1201,Campo Redondo,São Pedro da Aldeia,Grátis
+1202,Centro,São Pedro da Aldeia,Grátis
+1203,Colina,São Pedro da Aldeia,Grátis
+1204,Cruz,São Pedro da Aldeia,Grátis
+1205,Estação,São Pedro da Aldeia,Grátis
+1206,Flexeira,São Pedro da Aldeia,Grátis
+1207,Flexeira II,São Pedro da Aldeia,Grátis
+1208,Fluminense,São Pedro da Aldeia,Grátis
+1209,Itaí,São Pedro da Aldeia,Grátis
+1210,Jardim Arco Íris,São Pedro da Aldeia,Grátis
+1211,Jardim das Acácias,São Pedro da Aldeia,Grátis
+1212,Jardim Morada da Aldeia,São Pedro da Aldeia,Grátis
+1213,Jardim Primavera,São Pedro da Aldeia,Grátis
+1214,Jardim Soledade,São Pedro da Aldeia,Grátis
+1215,Loteamento Eugênio Moraes,São Pedro da Aldeia,Grátis
+1216,Morro do Milagre,São Pedro da Aldeia,Grátis
+1217,Mossoró,São Pedro da Aldeia,Grátis
+1218,Nova São Pedro,São Pedro da Aldeia,Grátis
+1219,Parque Arruda,São Pedro da Aldeia,Grátis
+1220,Parque Dois Meninos,São Pedro da Aldeia,Grátis
+1221,Parque Estoril,São Pedro da Aldeia,Grátis
+1222,Pau Rachado,São Pedro da Aldeia,Grátis
+1223,Pinheiros,São Pedro da Aldeia,Grátis
+1224,Poço Fundo,São Pedro da Aldeia,Grátis
+1225,Ponta da Areia,São Pedro da Aldeia,Grátis
+1226,Ponta do Ambrósio,São Pedro da Aldeia,Grátis
+1227,Porto da Aldeia,São Pedro da Aldeia,Grátis
+1228,Porto do Carro,São Pedro da Aldeia,Grátis
+1229,Praia Linda,São Pedro da Aldeia,Grátis
+1230,Praia do Sudoeste,São Pedro da Aldeia,Grátis
+1231,Recanto das Orquídeas,São Pedro da Aldeia,Grátis
+1232,Recanto do Sol,São Pedro da Aldeia,Grátis
+1233,Retiro,São Pedro da Aldeia,Grátis
+1234,Rua do Fogo,São Pedro da Aldeia,Grátis
+1235,Santo Antônio,São Pedro da Aldeia,Grátis
+1236,Sapeatiba Mirim,São Pedro da Aldeia,Grátis
+1237,São João,São Pedro da Aldeia,Grátis
+1238,São José,São Pedro da Aldeia,Grátis
+1239,São Mateus,São Pedro da Aldeia,Grátis
+1240,Sergeira,São Pedro da Aldeia,Grátis
+1241,Três Vendas,São Pedro da Aldeia,Grátis
+1242,Vinhateiro,São Pedro da Aldeia,Grátis
+1243,Atendemos todos os Bairros,Saquarema, R$ 100
+1245,Atendemos Todos os Bairros,Maricá,Grátis
+1246,Atendemos Todos os Bairros,Niterói,Grátis
+1247,Atendemos Todos os Bairros,São Gonçalo,Grátis
+1248,Atendemos Todos os Bairros,Guapirmirim,Grátis
+1249,Atendemos Todos Os Bairros,Volta Redonda,Grátis
+1250,Açude I,Volta Redonda,Grátis
+1251,Açude II,Volta Redonda,Grátis
+1252,Açude III,Volta Redonda,Grátis
+1253,Açude IV,Volta Redonda,Grátis
+1254,Aero Clube,Volta Redonda,Grátis
+1255,Água Limpa,Volta Redonda,Grátis
+1256,Aterrado,Volta Redonda,Grátis
+1257,Barreira Cravo,Volta Redonda,Grátis
+1258,Bela Vista,Volta Redonda,Grátis
+1259,Belmonte,Volta Redonda,Grátis
+1260,Siderlândia,Volta Redonda,Grátis
+1261,Belo Horizonte,Volta Redonda,Grátis
+1262,Brasilândia,Volta Redonda,Grátis
+1263,Caieira,Volta Redonda,Grátis
+1264,Cailândia,Volta Redonda,Grátis
+1265,Candelária,Volta Redonda,Grátis
+1266,Casa de Pedra,Volta Redonda,Grátis
+1267,Jd. Tiradentes,Volta Redonda,Grátis
+1268,Vila Rica,Volta Redonda,Grátis
+1269,Conforto,Volta Redonda,Grátis
+1270,Dom Bosco,Volta Redonda,Grátis
+1271,Eucaliptal,Volta Redonda,Grátis
+1272,Jardim Amália I e II,Volta Redonda,Grátis
+1273,Jardim Belmonte,Volta Redonda,Grátis
+1274,Jardim Belvedere,Volta Redonda,Grátis
+1275,Village Sul,Volta Redonda,Grátis
+1276,Samoa,Volta Redonda,Grátis
+1277,Recanto da Lagoa,Volta Redonda,Grátis
+1278,Cidade Nova,Volta Redonda,Grátis
+1279,Ipê Amarelo,Volta Redonda,Grátis
+1280,Jardim Europa,Volta Redonda,Grátis
+1281,Jardim Suíça,Volta Redonda,Grátis
+1282,Laranjal,Volta Redonda,Grátis
+1283,Minerlândia,Volta Redonda,Grátis
+1284,Monte Castelo,Volta Redonda,Grátis
+1285,Niterói,Volta Redonda,Grátis
+1286,Nossa Senhora das Graças,Volta Redonda,Grátis
+1287,Nova Primavera,Volta Redonda,Grátis
+1288,Padre Jósimo,Volta Redonda,Grátis
+1289,Pinto da Serra,Volta Redonda,Grátis
+1290,Ponte Alta,Volta Redonda,Grátis
+1291,Retiro,Volta Redonda,Grátis
+1292,Jd. Cidade do Aço,Volta Redonda,Grátis
+1293,Morada do Campo,Volta Redonda,Grátis
+1294,Rústico,Volta Redonda,Grátis
+1295,Santa Cruz I e II,Volta Redonda,Grátis
+1296,Santa Inêz,Volta Redonda,Grátis
+1297,Santa Rita do Zarur,Volta Redonda,Grátis
+1298,Santo Agostinho,Volta Redonda,Grátis
+1299,Parque das Ilhas,Volta Redonda,Grátis
+1300,Ilha Parque,Volta Redonda,Grátis
+1301,Cairana,Volta Redonda,Grátis
+1302,Varjão,Volta Redonda,Grátis
+1303,Acampamento São Jorge,Volta Redonda,Grátis
+1304,Morro da Conquista,Volta Redonda,Grátis
+1305,São Cristóvão,Volta Redonda,Grátis
+1306,São Geraldo,Volta Redonda,Grátis
+1307,São João,Volta Redonda,Grátis
+1308,São João Batista,Volta Redonda,Grátis
+1309,São Lucas,Volta Redonda,Grátis
+1310,São Luiz,Volta Redonda,Grátis
+1311,São Sebastião,Volta Redonda,Grátis
+1312,Sessenta,Volta Redonda,Grátis
+1313,Siderópolis,Volta Redonda,Grátis
+1314,Três Poços,Volta Redonda,Grátis
+1315,Vila Rica Parque Vitória,Volta Redonda,Grátis
+1316,Pedreira,Volta Redonda,Grátis
+1317,Vila Americana,Volta Redonda,Grátis
+1318,Vila Brasília,Volta Redonda,Grátis
+1319,Coqueiros,Volta Redonda,Grátis
+1320,Mariana Torres,Volta Redonda,Grátis
+1321,Nova Esperança,Volta Redonda,Grátis
+1322,Fazendinha,Volta Redonda,Grátis
+1323,Vale Verde,Volta Redonda,Grátis
+1324,Verde Vale,Volta Redonda,Grátis
+1325,Vila Mury,Volta Redonda,Grátis
+1326,Vila Santa Cecília,Volta Redonda,Grátis
+1327,Voldac,Volta Redonda,Grátis
+1328,Inoã,Maricá,R$ 50
+1329,Ponta Grossa,Maricá,R$ 50
+1330,Pé Pequeno,Niterói,Grátis
+1331,Piratininga,Niterói,Grátis
+1332,Ponta d'Areia,Niterói,Grátis
+1333,Rio do Ouro,Niterói,Grátis
+1334,Santa Bárbara,Niterói,Grátis
+1335,Santa Rosa,Niterói,Grátis
+1336,Santana,Niterói,Grátis
+1337,Santo Antônio,Niterói,Grátis
+1338,Sapê,Niterói,Grátis
+1339,São Domingos,Niterói,Grátis
+1340,São Francisco,Niterói,Grátis
+1341,São Lourenço,Niterói,Grátis
+1342,Serra Grande,Niterói,Grátis
+1343,Tenente Jardim,Niterói,Grátis
+1344,Várzea das Moças,Niterói,Grátis
+1345,Vila Progresso,Niterói,Grátis
+1346,Viçoso Jardim,Niterói,Grátis
+1347,Viradouro,Niterói,Grátis
+1348,Vital Brazil,Niterói,Grátis
+1349,Badu,Niterói,Grátis
+1350,Baldeador,Niterói,Grátis
+1351,Bairro de Fátima,Niterói,Grátis
+1352,Barreto,Niterói,Grátis
+1353,Boa Viagem,Niterói,Grátis
+1354,Cachoeiras,Niterói,Grátis
+1355,Cafubá,Niterói,Grátis
+1356,Camboinhas,Niterói,Grátis
+1357,Cantagalo,Niterói,Grátis
+1358,Caramujo,Niterói,Grátis
+1359,Centro,Niterói,Grátis
+1360,Charitas,Niterói,Grátis
+1361,Cubango,Niterói,Grátis
+1362,Engenho do Mato,Niterói,Grátis
+1363,Engenhoca,Niterói,Grátis
+1364,Fonseca,Niterói,Grátis
+1365,Gragoatá,Niterói,Grátis
+1367,Ilha da Conceição,Niterói,Grátis
+1368,Ingá,Niterói,Grátis
+1369,Itacoatiara,Niterói,Grátis
+1370,Itaipu,Niterói,Grátis
+1371,Ititioca,Niterói,Grátis
+1372,Jacaré,Niterói,Grátis
+1373,Jardim Imbuí,Niterói,Grátis
+1374,Jurujuba,Niterói,Grátis
+1375,Largo da Batalha,Niterói,Grátis
+1376,Maceió,Niterói,Grátis
+1377,Maria Paula,Niterói,Grátis
+1378,Maravista,Niterói,Grátis
+1379,Matapaca,Niterói,Grátis
+1380,Morro do Estado,Niterói,Grátis
+1381,Muriqui,Niterói,Grátis
+1382,Balneário Bambuí,Maricá,Grátis
+1383,Bananal,Maricá,Grátis
+1384,Barroco (centro de Itaipuaçu),Maricá,Grátis
+1385,Caju,Maricá,Grátis
+1386,Cajueiros,Maricá,Grátis
+1387,Calaboca,Maricá,Grátis
+1388,Camburi,Maricá,Grátis
+1389,Cassorotiba,Maricá,Grátis
+1390,Caxito,Maricá,Grátis
+1391,Chácaras de Inoã,Maricá,Grátis
+1392,Cordeirinho,Maricá,R$ 90
+1393,Espraiado,Maricá,Grátis
+1394,Guaratiba,Maricá,Grátis
+1396,Itaocaia Valley,Maricá,Grátis
+1397,Jacaroá,Maricá,Grátis
+1398,Jaconé,Maricá,Grátis
+1399,Jardim Atlântico Central,Maricá,Grátis
+1400,Jardim Atlântico Leste,Maricá,Grátis
+1401,Jardim Atlântico Oeste,Maricá,Grátis
+1402,Jardim Interlagos,Maricá,Grátis
+1403,Lagarto,Maricá,Grátis
+1404,Marquês de Maricá,Maricá,Grátis
+1405,Morada das Águias,Maricá,Grátis
+1406,Mumbuca,Maricá,Grátis
+1407,Pilar,Maricá,Grátis
+1408,Pindobas,Maricá,Grátis
+1409,Pindobal,Maricá,Grátis
+1410,Ponta Grossa,Maricá,Grátis
+1411,Praia de Itaipuaçu,Maricá,Grátis
+1412,Recanto de Itaipuaçu,Maricá,Grátis
+1413,Restinga de Maricá,Maricá,Grátis
+1414,Retiro,Maricá,Grátis
+1415,Rincão Mimoso,Maricá,Grátis
+1416,Santa Paula,Maricá,Grátis
+1417,São José do Imbassaí,Maricá,R$ 50
+1418,Silvado,Maricá,Grátis
+1419,SPAR,Maricá,Grátis
+1420,Ubatiba,Maricá,R$ 60
+1421,Vale da Figueira,Maricá,Grátis
+1422,Zacarias,Maricá,Grátis
+1423,Bananal,Guapimirim,Grátis
+1424,Barreira,Guapimirim,Grátis
+1425,Cadetes Fabres,Guapimirim,Grátis
+1426,Canal Magemirim,Guapimirim,Grátis
+1427,Caneca Fina,Guapimirim,Grátis
+1428,Cantagalo,Guapimirim,Grátis
+1429,Centro,Guapimirim,Grátis
+1430,Citrolândia,Guapimirim,Grátis
+1431,Cordovil,Guapimirim,Grátis
+1432,Corujas,Guapimirim,Grátis
+1433,Cotia,Guapimirim,Grátis
+1434,Espinhaço,Guapimirim,Grátis
+1435,Garrafão,Guapimirim,Grátis
+1436,Gleba Sete,Guapimirim,Grátis
+1437,Horto,Guapimirim,Grátis
+1438,Iconha,Guapimirim,Grátis
+1439,Jardim Guapimirim,Guapimirim,Grátis
+1440,Jardim Santo Amaro,Guapimirim,Grátis
+1441,Limoeiro,Guapimirim,Grátis
+1442,Monte Olivete,Guapimirim,Grátis
+1443,Nova Marília,Guapimirim,Grátis
+1444,Orindi,Guapimirim,Grátis
+1445,Paiol,Guapimirim,Grátis
+1447,Parada Modelo,Guapimirim,Grátis
+1448,Paraíso,Guapimirim,Grátis
+1449,Parque Freixal,Guapimirim,Grátis
+1450,Parque Janaina,Guapimirim,Grátis
+1451,Parque Nossa Senhora da Ajuda,Guapimirim,Grátis
+1452,Parque Santa Eugênia,Guapimirim,Grátis
+1453,Parque Silvestre,Guapimirim,Grátis
+1454,Quinta Mariana,Guapimirim,Grátis
+1455,Sapê,Guapimirim,Grátis
+1456,Segredo,Guapimirim,Grátis
+1457,Sítio Santa Terezinha,Guapimirim,Grátis
+1458,Sítio Santo Antônio,Guapimirim,Grátis
+1459,Vale das Pedrinhas,Guapimirim,Grátis
+1460,Vale do Jequitibá,Guapimirim,Grátis
+1461,Várzea Alegre,Guapimirim,Grátis
+1462,Vila Olímpia.,Guapimirim,Grátis
+1463,Almerinda,São Gonçalo,Grátis
+1464,Amendoeira,São Gonçalo,Grátis
+1465,Anaia Grande,São Gonçalo,Grátis
+1466,Anaia Pequeno,São Gonçalo,Grátis
+1467,Apolo III,São Gonçalo,Grátis
+1468,Arrastão,São Gonçalo,Grátis
+1469,Arsenal,São Gonçalo,Grátis
+1470,Bairro Pita I,São Gonçalo,Grátis
+1471,Barracão,São Gonçalo,Grátis
+1472,Barro Vermelho I,São Gonçalo,Grátis
+1473,Barro Vermelho II,São Gonçalo,Grátis
+1474,Boa Vista,São Gonçalo,Grátis
+1475,Boaçu,São Gonçalo,Grátis
+1476,Bom Retiro,São Gonçalo,Grátis
+1477,Brasilândia I,São Gonçalo,Grátis
+1478,Brasilândia II,São Gonçalo,Grátis
+1479,Camarão,São Gonçalo,Grátis
+1480,Colubandê,São Gonçalo,Grátis
+1481,Covanca I,São Gonçalo,Grátis
+1482,Covanca II,São Gonçalo,Grátis
+1483,Cruzeiro do Sul,São Gonçalo,Grátis
+1484,Engenho do Roçado,São Gonçalo,Grátis
+1485,Engenho Pequeno I,São Gonçalo,Grátis
+1486,Engenho Pequeno II,São Gonçalo,Grátis
+1487,Estrela do Norte,São Gonçalo,Grátis
+1488,Fazenda dos Mineiros,São Gonçalo,Grátis
+1489,Galo Branco,São Gonçalo,Grátis
+1490,Gebara,São Gonçalo,Grátis
+1491,Gradim,São Gonçalo,Grátis
+1492,Guarani,São Gonçalo,Grátis
+1493,Guaxindiba,São Gonçalo,Grátis
+1494,Iêda,São Gonçalo,Grátis
+1495,Ipiíba,São Gonçalo,Grátis
+1496,Itaóca,São Gonçalo,Grátis
+1497,Itaúna,São Gonçalo,Grátis
+1498,Jardim Alcântara,São Gonçalo,Grátis
+1499,Jardim Amendoeira,São Gonçalo,Grátis
+1500,Jardim Catarina,São Gonçalo,Grátis
+1501,Jardim Nova República,São Gonçalo,Grátis
+1502,Lagoinha I,São Gonçalo,Grátis
+1503,Lagoinha II,São Gonçalo,Grátis
+1504,Laranjal,São Gonçalo,Grátis
+1505,Largo da Ideia I,São Gonçalo,Grátis
+1506,Largo da Ideia II,São Gonçalo,Grátis
+1507,Lindo Parque I,São Gonçalo,Grátis
+1508,Lindo Parque II,São Gonçalo,Grátis
+1509,Luiz Caçador,São Gonçalo,Grátis
+1510,Mangueira,São Gonçalo,Grátis
+1511,Marambaia,São Gonçalo,Grátis
+1512,Maria Paula I,São Gonçalo,Grátis
+1513,Maria Paula II,São Gonçalo,Grátis
+1514,Miriambi,São Gonçalo,Grátis
+1515,Monjolo,São Gonçalo,Grátis
+1516,Morro do Castro,São Gonçalo,Grátis
+1517,Mutondo,São Gonçalo,Grátis
+1518,Mutuá,São Gonçalo,Grátis
+1519,Mutuaguaçú,São Gonçalo,Grátis
+1520,Mutuapira,São Gonçalo,Grátis
+1521,Neves I,São Gonçalo,Grátis
+1522,Neves II,São Gonçalo,Grátis
+1523,Novo México,São Gonçalo,Grátis
+1524,Nova Cidade,São Gonçalo,Grátis
+1525,Palmeiras,São Gonçalo,Grátis
+1526,Pacheco I,São Gonçalo,Grátis
+1527,Pacheco II,São Gonçalo,Grátis
+1528,Parada 40,São Gonçalo,Grátis
+1529,Paraíso,São Gonçalo,Grátis
+1530,Patronato,São Gonçalo,Grátis
+1531,Pita II,São Gonçalo,Grátis
+1532,Porto da Madama,São Gonçalo,Grátis
+1533,Porto da Pedra,São Gonçalo,Grátis
+1534,Porto do Rosa,São Gonçalo,Grátis
+1535,Porto Novo,São Gonçalo,Grátis
+1536,Porto Velho,São Gonçalo,Grátis
+1537,Raul Veiga I,São Gonçalo,Grátis
+1538,Raul Veiga II,São Gonçalo,Grátis
+1539,Recanto das Acácias,São Gonçalo,Grátis
+1540,Rio do Ouro,São Gonçalo,Grátis
+1541,Rocha,São Gonçalo,Grátis
+1542,Rosane,São Gonçalo,Grátis
+1543,Sacramento I,São Gonçalo,Grátis
+1544,Sacramento II,São Gonçalo,Grátis
+1545,Salgueiro,São Gonçalo,Grátis
+1546,Santa Catarina I,São Gonçalo,Grátis
+1547,Santa Catarina II,São Gonçalo,Grátis
+1548,Santa Izabel,São Gonçalo,Grátis
+1549,Santa Luzia,São Gonçalo,Grátis
+1550,São Miguel,São Gonçalo,Grátis
+1551,Tenente Jardim,São Gonçalo,Grátis
+1552,Tiradentes,São Gonçalo,Grátis
+1553,Tribobó I,São Gonçalo,Grátis
+1554,Tribobó II,São Gonçalo,Grátis
+1555,Trindade,São Gonçalo,Grátis
+1556,Vale das Moças,São Gonçalo,Grátis
+1557,Venda da Cruz,São Gonçalo,Grátis
+1558,Vila Condoza,São Gonçalo,Grátis
+1559,Vila Lage,São Gonçalo,Grátis
+1560,Vila Três,São Gonçalo,Grátis
+1561,Vila Yara,São Gonçalo,Grátis
+1562,Vista Alegre,São Gonçalo,Grátis
+1563,Zé Garoto I,São Gonçalo,Grátis
+1564,Zé Garoto II,São Gonçalo,Grátis
+1565,Zumbi,São Gonçalo,Grátis
+1679,Praça Seca,Rio de Janeiro,Grátis
+1680,Centro,Itaboraí,Grátis
+1681,Ampliação,Itaboraí,Grátis
+1682,Areal,Itaboraí,Grátis
+1683,Badureco,Itaboraí,Grátis
+1684,Bela Vista,Itaboraí,Grátis
+1685,Bonfim,Itaboraí,Grátis
+1686,Caluge,Itaboraí,R$ 80
+1687,Calundu,Itaboraí,Grátis
+1688,City Areal,Itaboraí,Grátis
+1689,Colônia,Itaboraí,Grátis
+1690,Engenho Velho,Itaboraí,Grátis
+1691,Esperança (Reta Velha e Reta Nova),Itaboraí,R$ 80
+1692,Chácaras Iguá,Itaboraí,Grátis
+1693,Itaville,Itaboraí,Grátis
+1694,Jardim Ferma,Itaboraí,Grátis
+1695,Joaquim de Oliveira,Itaboraí,Grátis
+1696,Jardim Progresso,Itaboraí,Grátis
+1697,Nancilândia,Itaboraí,Grátis
+1698,Nova Cidade,Itaboraí,Grátis
+1699,Outeiro das Pedras,Itaboraí,Grátis
+1700,Picos,Itaboraí,Grátis
+1701,Quissamã,Itaboraí,R$ 80
+1702,Retiro,Itaboraí,Grátis
+1703,Retiro São Joaquim,Itaboraí,Grátis
+1704,Rio Várzea,Itaboraí,Grátis
+1705,Santo Expedito,Itaboraí,Grátis
+1706,Sapê,Itaboraí,Grátis
+1707,Sossego,Itaboraí,Grátis
+1708,Três Pontes,Itaboraí,Grátis
+1709,Venda das Pedras,Itaboraí,Grátis
+1710,Vila Rica,Itaboraí,R$ 80
+1711,Porto das Caixas,Itaboraí,Grátis
+1712,Jardim Itajubá,Itaboraí,Grátis
+1713,Nossa Senhora da Conceição,Itaboraí,Grátis
+1714,Itambi,Itaboraí,Grátis
+1715,Gebara I,Itaboraí,Grátis
+1716,Grande Rio,Itaboraí,Grátis
+1717,Jardim Itambi,Itaboraí,Grátis
+1718,João Caetano,Itaboraí,Grátis
+1719,Morada do Sol I,Itaboraí,Grátis
+1720,Morada do Sol II,Itaboraí,Grátis
+1721,Parque Aurora,Itaboraí,Grátis
+1722,Sambaetiba,Itaboraí,R$ 80
+1723,Alto do Jacu,Itaboraí,Grátis
+1724,Chácaras Bela Vista,Itaboraí,Grátis
+1725,Quinta dos Colibris,Itaboraí,Grátis
+1726,Visconde de Itaboraí,Itaboraí,Grátis
+1727,Jardim Itamarati,Itaboraí,Grátis
+1728,Maravilha,Itaboraí,Grátis
+1729,Vila Visconde,Itaboraí,Grátis
+1730,Village do Sol,Itaboraí,Grátis
+1731,Vila Moraes,Itaboraí,Grátis
+1732,Vila Esperança,Itaboraí,Grátis
+1733,Cabuçu,Itaboraí,Grátis
+1734,Curuzu,Itaboraí,Grátis
+1735,Pitangas,Itaboraí,Grátis
+1736,Recanto dos Magalhães,Itaboraí,Grátis
+1737,São José,Itaboraí,Grátis
+1738,São Sebastião,Itaboraí,Grátis
+1739,Vila Verde,Itaboraí,Grátis
+1740,Aldeia da Prata,Itaboraí,Grátis
+1741,Manilha,Itaboraí,Grátis
+1742,Apolo II,Itaboraí,Grátis
+1743,Granjas Cabuçu,Itaboraí,Grátis
+1744,Helianópolis,Itaboraí,Grátis
+1745,Monte Verde,Itaboraí,Grátis
+1746,Novo Horizonte,Itaboraí,Grátis
+1747,Santo Antônio,Itaboraí,Grátis
+1748,São Miguel,Itaboraí,Grátis
+1749,Vila Brasil,Itaboraí,Grátis
+1750,Marambaia,Itaboraí,Grátis
+1751,Vila Gabriela,Itaboraí,Grátis
+1752,Nova Capital,Itaboraí,Grátis
+1753,Jardim Shangrilá,Itaboraí,Grátis
+1754,Jardim Maicon,Itaboraí,Grátis
+1755,Nova Aldeia,Itaboraí,Grátis
+1756,Aldeia Velha,Itaboraí,Grátis
+1757,Centro - Pachecos,Itaboraí,Grátis
+1758,Granjas Mirassol,Itaboraí,Grátis
+1759,Parque Novelo,Itaboraí,Grátis
+1760,Montevidio,Itaboraí,Grátis
+1761,Itapacorá,Itaboraí,Grátis
+1762,Perobas,Itaboraí,Grátis
+1763,Muriqui,Itaboraí,Grátis
+1764,Morro do Chapéu,Itaboraí,Grátis
+1765,Bibinha,Itaboraí,Grátis
+1766,Fonte dos Bambus,Itaboraí,Grátis
+1767,Guindaste,Itaboraí,Grátis
+1768,Lobos,Itaboraí,Grátis
+1769,Ponte Preta,Magé,Grátis
+1770,Alcântara,São Gonçalo,Grátis
+1771,Anaia Grande,São Gonçalo,Grátis
+1772,Arsenal,São Gonçalo,Grátis
+1773,Laranjal,São Gonçalo,Grátis
+1774,Morro do Castro,São Gonçalo,Grátis
+1775,Mutuá,São Gonçalo,Grátis
+1776,Barro Vermelho,São Gonçalo,Grátis
+1777,Boa Vista,São Gonçalo,Grátis
+1778,Boaçu,São Gonçalo,Grátis
+1779,Brasilândia,São Gonçalo,Grátis
+1780,Camarão,São Gonçalo,Grátis
+1781,Centro,São Gonçalo,Grátis
+1782,Coelho,São Gonçalo,Grátis
+1783,Colubandê,São Gonçalo,Grátis
+1784,Covanca,São Gonçalo,Grátis
+1785,Engenho Pequeno,São Gonçalo,Grátis
+1786,Fazenda dos Mineiros,São Gonçalo,Grátis
+1787,Galo Branco,São Gonçalo,Grátis
+1788,Gradim,São Gonçalo,Grátis
+1789,Porto da Madama,São Gonçalo,Grátis
+1790,Guaxindiba,São Gonçalo,Grátis
+1791,Itaitindiba,São Gonçalo,Grátis
+1792,Itaoca,São Gonçalo,Grátis
+1793,Itaúna,São Gonçalo,Grátis
+1794,Jardim Amendoeira,São Gonçalo,Grátis
+1795,Jardim Catarina,São Gonçalo,Grátis
+1796,Lagoinha,São Gonçalo,Grátis
+1797,Largo da Ideia,São Gonçalo,Grátis
+1798,Lindo Parque,São Gonçalo,Grátis
+1799,Luís Caçador,São Gonçalo,Grátis
+1800,Maria Paula (bairro),São Gonçalo,Grátis
+1801,Mutondo,São Gonçalo,Grátis
+1802,Neves,São Gonçalo,Grátis
+1803,Nova Cidade,São Gonçalo,Grátis
+1804,Novo México (bairro),São Gonçalo,Grátis
+1805,Pacheco,São Gonçalo,Grátis
+1806,Parada 40,São Gonçalo,Grátis
+1807,Paraíso,São Gonçalo,Grátis
+1808,Patronato,São Gonçalo,Grátis
+1809,Pita,São Gonçalo,Grátis
+1810,Porto do Rosa,São Gonçalo,Grátis
+1811,Porto Novo,São Gonçalo,Grátis
+1812,Porto da Pedra (bairro),São Gonçalo,Grátis
+1813,Porto Velho,São Gonçalo,Grátis
+1814,Raul Veiga,São Gonçalo,Grátis
+1815,Rio do Ouro (bairro),São Gonçalo,Grátis
+1816,Rocha,São Gonçalo,Grátis
+1817,Sacramento,São Gonçalo,Grátis
+1818,Salgueiro,São Gonçalo,Grátis
+1819,Santa Catarina,São Gonçalo,Grátis
+1820,Santa Isabel,São Gonçalo,Grátis
+1821,São Miguel,São Gonçalo,Grátis
+1822,Tribobó,São Gonçalo,Grátis
+1823,Trindade,São Gonçalo,Grátis
+1824,Várzea das Moças,São Gonçalo,Grátis
+1825,Venda da Cruz,São Gonçalo,Grátis
+1826,Vila Candoza,São Gonçalo,Grátis
+1827,Vila Lage,São Gonçalo,Grátis
+1828,Vista Alegre,São Gonçalo,Grátis
+1829,Zé Garoto,São Gonçalo,Grátis
+1830,Espaço Garden,São Gonçalo,Grátis
+1831,Amapá,Duque de Caxias,Grátis
+1832,Aviário,Duque de Caxias,Grátis
+1833,Bairro de Fatima,Duque de Caxias,Grátis
+1834,Bambu Amarelo,Duque de Caxias,Grátis
+1835,Bar dos Cavaleiros,Duque de Caxias,Grátis
+1836,Barreiro,Duque de Caxias,Grátis
+1837,Barro Branco,Duque de Caxias,Grátis
+1838,Campos Elíseos,Duque de Caxias,Grátis
+1839,Cangulo,Duque de Caxias,Grátis
+1840,Cantão,Duque de Caxias,Grátis
+1841,Carolina,Duque de Caxias,Grátis
+1842,Carreteiro,Duque de Caxias,Grátis
+1843,Centro,Duque de Caxias,Grátis
+1844,Chapéu do Sol,Duque de Caxias,Grátis
+1845,Chácaras Arcampo,Duque de Caxias,Grátis
+1846,Chácaras Rio-Petrópolis,Duque de Caxias,Grátis
+1847,Cidade dos Meninos,Duque de Caxias,Grátis
+1848,Corte Oito,Duque de Caxias,Grátis
+1849,Doutor Laureano,Duque de Caxias,Grátis
+1850,Engenho do Porto,Duque de Caxias,Grátis
+1851,Favela do Lixão,Duque de Caxias,Grátis
+1852,Fazenda Piranema,Duque de Caxias,Grátis
+1853,Figueira,Duque de Caxias,Grátis
+1854,Garrão,Duque de Caxias,Grátis
+1855,Graças,Duque de Caxias,Grátis
+1856,Gramacho,Duque de Caxias,Grátis
+1857,Igreja Velha,Duque de Caxias,Grátis
+1858,Imbariê,Duque de Caxias,Grátis
+1859,Jardim 25 de Agosto,Duque de Caxias,Grátis
+1860,Jardim Anhangá,Duque de Caxias,Grátis
+1861,Jardim Barro Branco,Duque de Caxias,Grátis
+1862,Jardim das Oliveiras,Duque de Caxias,Grátis
+1863,Jardim Glória,Duque de Caxias,Grátis
+1864,Jardim Gramacho,Duque de Caxias,Grátis
+1865,Jardim Imbariê,Duque de Caxias,Grátis
+1866,Jardim Leal,Duque de Caxias,Grátis
+1867,Jardim Olavo Bilac,Duque de Caxias,Grátis
+1868,Jardim Olimpo,Duque de Caxias,Grátis
+1869,Jardim Porangaba,Duque de Caxias,Grátis
+1870,Jardim Rotsen,Duque de Caxias,Grátis
+1871,Jardim Santa Helena,Duque de Caxias,Grátis
+1872,Jardim Vila Nova,Duque de Caxias,Grátis
+1873,Jardim Vista Alegre,Duque de Caxias,Grátis
+1874,Jurema,Duque de Caxias,Grátis
+1875,Km 51,Duque de Caxias,Grátis
+1876,Lagunas e Dourados,Duque de Caxias,Grátis
+1877,Lamarão,Duque de Caxias,Grátis
+1878,Lote XV,Duque de Caxias,Grátis
+1879,Mantiquira,Duque de Caxias,Grátis
+1880,Nova Campinas,Duque de Caxias,Grátis
+1881,Nossa Senhora das Graças,Duque de Caxias,Grátis
+1882,Nossa Senhora do Carmo,Duque de Caxias,Grátis
+1883,Novo São Bento,Duque de Caxias,Grátis
+1884,Oscar Vidal,Duque de Caxias,Grátis
+1885,Pantanal,Duque de Caxias,Grátis
+1886,Parada Angélica,Duque de Caxias,Grátis
+1887,Parada Morabi,Duque de Caxias,Grátis
+1888,Parque Alvorada,Duque de Caxias,Grátis
+1889,Parque Beira Mar,Duque de Caxias,Grátis
+1890,Parque Capivari,Duque de Caxias,Grátis
+1891,Parque Centenário,Duque de Caxias,Grátis
+1892,Parque Duque,Duque de Caxias,Grátis
+1893,Parque Eldorado,Duque de Caxias,Grátis
+1894,Parque Equitativa,Duque de Caxias,Grátis
+1895,Parque Felicidade,Duque de Caxias,Grátis
+1896,Parque Fluminense,Duque de Caxias,Grátis
+1897,Parque Lafaiete,Duque de Caxias,Grátis
+1898,Parque Muisa,Duque de Caxias,Grátis
+1899,Parque Nova Esperança,Duque de Caxias,Grátis
+1900,Parque Paulicéia,Duque de Caxias,Grátis
+1901,Parque Patricia,Duque de Caxias,Grátis
+1902,Parque Paulista,Duque de Caxias,Grátis
+1903,Parque Samirópolis,Duque de Caxias,Grátis
+1904,Paul de Sarapuí,Duque de Caxias,Grátis
+1905,Pedreira,Duque de Caxias,Grátis
+1906,Periquitos,Duque de Caxias,Grátis
+1907,Pilar,Duque de Caxias,Grátis
+1908,Pocilga,Duque de Caxias,Grátis
+1909,Prainha,Duque de Caxias,Grátis
+1910,Reta do Bicão,Duque de Caxias,Grátis
+1911,Santa Cruz da Serra,Duque de Caxias,Grátis
+1912,Santa Lúcia,Duque de Caxias,Grátis
+1913,Santa Rosa,Duque de Caxias,Grátis
+1914,Santo Antônio,Duque de Caxias,Grátis
+1915,Santo Antônio da Serra,Duque de Caxias,Grátis
+1916,Santo Izidro,Duque de Caxias,Grátis
+1917,Saracuruna,Duque de Caxias,Grátis
+1918,Sarapuí,Duque de Caxias,Grátis
+1919,São Bento,Duque de Caxias,Grátis
+1920,São Lourenço,Duque de Caxias,Grátis
+1921,Taquara,Duque de Caxias,Grátis
+1922,Taboleiro,Duque de Caxias,Grátis
+1923,Tia Anastácia,Duque de Caxias,Grátis
+1924,Vila Bernadete,Duque de Caxias,Grátis
+1925,Vila Bonança,Duque de Caxias,Grátis
+1926,Vila Canaan,Duque de Caxias,Grátis
+1927,Vila Capixaba,Duque de Caxias,Grátis
+1928,Vila Cocota,Duque de Caxias,Grátis
+1929,Vila Ema,Duque de Caxias,Grátis
+1930,Vila Guanabara,Duque de Caxias,Grátis
+1931,Vila Itamarati,Duque de Caxias,Grátis
+1932,Vila Maria Helena,Duque de Caxias,Grátis
+1933,Vila Meriti,Duque de Caxias,Grátis
+1934,Vila Sapê,Duque de Caxias,Grátis
+1935,Vila Sarapuí,Duque de Caxias,Grátis
+1936,Vila Santa Alice,Duque de Caxias,Grátis
+1937,Vila São José,Duque de Caxias,Grátis
+1938,Vila São Judas Tadeu,Duque de Caxias,Grátis
+1939,Vila São Luiz,Duque de Caxias,Grátis
+1940,Vila São Sebastião,Duque de Caxias,Grátis
+1941,Vila Sase,Duque de Caxias,Grátis
+1942,Vila Urussaí,Duque de Caxias,Grátis
+1943,Xerém,Duque de Caxias,Grátis
+1944,Espaço Garden,São Gonçalo,Grátis
+1945,Centro (São João de Meriti),São João de Meriti,Grátis
+1946,Vila Rosali,São João de Meriti,Grátis
+1947,Vilar dos Teles,São João de Meriti,Grátis
+1948,Agostinho Porto,São João de Meriti,Grátis
+1949,Éden (São João de Meriti),São João de Meriti,Grátis
+1950,Engenheiro Belford,São João de Meriti,Grátis
+1951,Grande Rio,São João de Meriti,Grátis
+1952,Jardim Meriti,São João de Meriti,Grátis
+1953,Parque Alian,São João de Meriti,Grátis
+1954,Parque Analândia,São João de Meriti,Grátis
+1955,Tomazinho,São João de Meriti,Grátis
+1956,Venda Velha,São João de Meriti,Grátis
+1957,Vila Norma,São João de Meriti,Grátis
+1958,Vila Rosali,São João de Meriti,Grátis
+1959,Vila Tiradentes,São João de Meriti,Grátis
+1960,Alegria,Miguel Pereira,Grátis
+1961,Arcádia,Miguel Pereira,Grátis
+1962,Barão de Javary,Miguel Pereira,Grátis
+1963,Centro,Miguel Pereira,Grátis
+1964,Conrado,Miguel Pereira,Grátis
+1965,Mangueiras,Miguel Pereira,Grátis
+1966,Paes Leme,Miguel Pereira,Grátis
+1967,Santa Branca,Miguel Pereira,Grátis
+1968,Vera Cruz,Miguel Pereira,Grátis
+1969,Vila Suissa,Miguel Pereira,Grátis
+1970,ALTO RECANTO,Paty do Alferes,Grátis
+1971,ANTAS,Paty do Alferes,Grátis
+1972,ANTÔNIO JOAQUIM,Paty do Alferes,Grátis
+1973,AQUENTA SOL,Paty do Alferes,Grátis
+1974,ARAÇÁ,Paty do Alferes,Grátis
+1975,ARCOZELO,Paty do Alferes,Grátis
+1976,AVELAR,Paty do Alferes,Grátis
+1977,BARRO BRANCO,Paty do Alferes,Grátis
+1978,BELA VISTA,Paty do Alferes,Grátis
+1979,BOA VISTA,Paty do Alferes,Grátis
+1980,CAMPO VERDE,Paty do Alferes,Grátis
+1981,CAPIVARA,Paty do Alferes,Grátis
+1982,CENTRO,Paty do Alferes,Grátis
+1983,CHAVE DE OURO,Paty do Alferes,Grátis
+1984,COQUEIROS,Paty do Alferes,Grátis
+1985,CÓRREGO RICO,Paty do Alferes,Grátis
+1986,ENCANTO,Paty do Alferes,Grátis
+1987,ESPERANÇA,Paty do Alferes,Grátis
+1988,FAZENDA MANGALARGA,Paty do Alferes,Grátis
+1989,GOIABAL,Paty do Alferes,Grátis
+1990,GRANJA CALIFÓRNIA,Paty do Alferes,Grátis
+1991,GUARIBÚ,Paty do Alferes,Grátis
+1992,HORIZONTE,Paty do Alferes,Grátis
+1993,MANTIQUEIRA,Paty do Alferes,Grátis
+1994,MARAVILHA,Paty do Alferes,Grátis
+1995,MATO GROSSO,Paty do Alferes,Grátis
+1996,MONTE ALEGRE,Paty do Alferes,Grátis
+1997,MONTE RASO,Paty do Alferes,Grátis
+1998,PAIOL VELHO,Paty do Alferes,Grátis
+1999,PALMARES,Paty do Alferes,Grátis
+2000,PARQUE BARCELOS,Paty do Alferes,Grátis
+2001,PARQUE DAS ACÁCIAS,Paty do Alferes,Grátis
+2002,PARQUE INDUSTRIAL,Paty do Alferes,Grátis
+2003,PEDRAS RUIVAS,Paty do Alferes,Grátis
+2004,POAIA,Paty do Alferes,Grátis
+2005,RECANTO,Paty do Alferes,Grátis
+2006,RECANTO DOS EUCALIPTOS,Paty do Alferes,Grátis
+2007,RIO PARDO,Paty do Alferes,Grátis
+2008,ROSEIRAL,Paty do Alferes,Grátis
+2009,SANTA ROSA,Paty do Alferes,Grátis
+2010,SANTO ANTÔNIO,Paty do Alferes,Grátis
+2011,SÃO JOAQUIM,Paty do Alferes,Grátis
+2012,SAUDADE,Paty do Alferes,Grátis
+2013,TRÊS PORTEIRAS,Paty do Alferes,Grátis
+2014,VILA RICA,Paty do Alferes,Grátis
+2015,VISTA ALEGRE,Paty do Alferes,Grátis
+2016,ZENOBIÓPOLIS,Paty do Alferes,Grátis
+2017,Três Rios,Alto Purys,R$ 100
+2018,Três Rios,Ataúlfo,R$ 100
+2019,Três Rios,Barros Franco,R$ 100
+2020,Três Rios,Bemposta,R$ 100
+2021,Três Rios,Boa União,R$ 100
+2022,Três Rios,Caixa D Água,R$ 100
+2023,Três Rios,Cantagalo,R$ 100
+2024,Três Rios,Cariri,R$ 100
+2025,Três Rios,Centro,R$ 100
+2026,Três Rios,Cidade Nova,R$ 100
+2027,Três Rios,Grama,R$ 100
+2028,Três Rios,Habitat,R$ 100
+2029,Três Rios,Hermogênio Silva,R$ 100
+2030,Três Rios,Itajoana,R$ 100
+2031,Três Rios,Jaqueira,R$ 100
+2032,Três Rios,Jardim Primavera,R$ 100
+2033,Três Rios,Ladeiras das Palmeiras,R$ 100
+2034,Três Rios,Mãe Preta,R$ 100
+2035,Três Rios,Margem Direita,R$ 100
+2036,Três Rios,Mirante Sul,R$ 100
+2037,Três Rios,Monte Castelo,R$ 100
+2038,Três Rios,Morada do Sol,R$ 100
+2039,Três Rios,Morro do C.T.B.,R$ 100
+2040,Três Rios,Morro do Sargento,R$ 100
+2041,Três Rios,Morro dos Caetanos,R$ 100
+2042,Três Rios,Moura Brasil,R$ 100
+2043,Três Rios,Mutirão,R$ 100
+2044,Três Rios,Nova Niterói,R$ 100
+2045,Três Rios,Nova Três Rios,R$ 100
+2046,Três Rios,Palmital,R$ 100
+2047,Três Rios,Parque dos Ipês,R$ 100
+2048,Três Rios,Passa Tempo,R$ 100
+2049,Três Rios,Pátio da Estação,R$ 100
+2050,Três Rios,Pilões,R$ 100
+2051,Três Rios,Ponte das Garças,R$ 100
+2052,Três Rios,Ponto Azul,R$ 100
+2053,Três Rios,Praça Juscelino Kubitschek,R$ 100
+2054,Três Rios,Portão Vermelho,R$ 100
+2055,Três Rios,Purys,R$ 100
+2056,Três Rios,Residencial Vila Nova,R$ 100
+2057,Três Rios,Rua Direita,R$ 100
+2058,Três Rios,São Carlos,R$ 100
+2059,Três Rios,Santa Cecília,R$ 100
+2060,Três Rios,Santa Rosa,R$ 100
+2061,Três Rios,Santa Terezinha,R$ 100
+2062,Três Rios,Triângulo,R$ 100
+2063,Três Rios,Vale dos Barões,R$ 100
+2064,Três Rios,Vale da Cachoeira,R$ 100
+2065,Três Rios,Várzea de Otorino,R$ 100
+2066,Três Rios,Vila Esperança,R$ 100
+2067,Três Rios,Vila Estrela,R$ 100
+2068,Três Rios,Vila Isabel,R$ 100
+2069,Três Rios,Vila Nova,R$ 100
+2070,Três Rios,Werneck Marine,R$ 100
+2071,Centro,Paracambi,R$ 80
+2072,Cascata,Paracambi,R$ 80
+2073,Fábrica,Paracambi,R$ 80
+2074,Raia,Paracambi,R$ 80
+2075,Quilombo,Paracambi,R$ 80
+2076,Capinheira,Paracambi,R$ 80
+2077,BNH de Cima,Paracambi,R$ 80
+2078,BNH de Baixo,Paracambi,R$ 80
+2079,Jardim Nova Era,Paracambi,R$ 80
+2080,Costa Verde,Paracambi,R$ 80
+2081,Bom Jardim,Paracambi,R$ 80
+2082,Lages,Paracambi,R$ 80
+2083,Mutirão,Paracambi,R$ 80
+2084,Guarajuba,Paracambi,R$ 80
+2085,Amapá,Paracambi,R$ 80
+2086,Ramalho,Paracambi,R$ 80
+2087,Vila São José,Paracambi,R$ 80
+2088,Sabugo,Paracambi,R$ 80
+2089,Saudoso,Paracambi,R$ 80
+2090,Km 9,Paracambi,R$ 80
+2091,Coroado,Paracambi,R$ 80
+2092,Cabral,Paracambi,R$ 80
+2093,Mário Belo,Paracambi,R$ 80
+2094,Boqueirão,Paracambi,R$ 80
+2095,Pacheco,Paracambi,R$ 80
+2096,Vila Nova,Paracambi,R$ 80
+2097,Ponte Coberta,Paracambi,R$ 80
+2098,São Lourenço,Paracambi,R$ 80
+2099,Engenheiro Gurgel (Serra),Paracambi,R$ 80
+2100,Barreira,Paracambi,R$ 80
+2101,Vale da Conquista,Paracambi,R$ 80
+2102,Paraíso,Paracambi,R$ 80
+2103,Floresta,Paracambi,R$ 80
+2104,Centro,Paraíba do Sul,"R$80,00"
+2105,Barão de Angra,Paraíba do Sul,"R$80,00"
+2106,Brocotó,Paraíba do Sul,"R$80,00"
+2107,Cerâmica,Paraíba do Sul,"R$80,00"
+2108,Engenheiro Carvalhaes,Paraíba do Sul,"R$80,00"
+2109,Lavapés,Paraíba do Sul,"R$80,00"
+2110,Liberdade,Paraíba do Sul,"R$80,00"
+2111,Limoeiro,Paraíba do Sul,"R$80,00"
+2112,Palhas,Paraíba do Sul,"R$80,00"
+2113,Paraíba do Sul,Paraíba do Sul,"R$80,00"
+2114,Veraneio Salutaris,Paraíba do Sul,"R$80,00"
+2115,Vieira Cortez,Paraíba do Sul,"R$80,00"
+2116,Salutaris,Paraíba do Sul,"R$80,00"
+2117,Barrinha,Paraíba do Sul,"R$80,00"
+2118,Bela Vista,Paraíba do Sul,"R$80,00"
+2119,Fernandó,Paraíba do Sul,"R$80,00"
+2120,Grama,Paraíba do Sul,"R$80,00"
+2121,Jatobá,Paraíba do Sul,"R$80,00"
+2122,Marrecas,Paraíba do Sul,"R$80,00"
+2123,Niágara,Paraíba do Sul,"R$80,00"
+2124,Retiro,Paraíba do Sul,"R$80,00"
+2125,Queima-Sangue,Paraíba do Sul,"R$80,00"
+2126,Santo Antônio,Paraíba do Sul,"R$80,00"
+2127,Inconfidência (Sebollas),Paraíba do Sul,"R$80,00"
+2128,Água Fria,Paraíba do Sul,"R$80,00"
+2129,Barra de Fagundes,Paraíba do Sul,"R$80,00"
+2130,Mato Grosso,Paraíba do Sul,"R$80,00"
+2131,Membeca,Paraíba do Sul,"R$80,00"
+2132,Retiro de Sebollas,Paraíba do Sul,"R$80,00"
+2133,Sardoal,Paraíba do Sul,"R$80,00"
+2134,Passatempo,Paraíba do Sul,"R$80,00"
+2135,Rio Acima,Paraíba do Sul,"R$80,00"
+2136,Rio Manso,Paraíba do Sul,"R$80,00"
+2137,Saudade,Paraíba do Sul,"R$80,00"
+2138,Sertão do Calixto,Paraíba do Sul,"R$80,00"
+2139,Werneck,Paraíba do Sul,"R$80,00"
+2140,Alvorada,Paraíba do Sul,"R$80,00"
+2141,Cavaru,Paraíba do Sul,"R$80,00"
+2142,Caminho de Dentro,Paraíba do Sul,"R$80,00"
+2143,Inema,Paraíba do Sul,"R$80,00"
+2144,Jatay,Paraíba do Sul,"R$80,00"
+2145,Matozinhos,Paraíba do Sul,"R$80,00"
+2146,Água Fria,Mendes,R$ 60
+2147,Bela Vista,Mendes,R$ 60
+2148,Boa Esperança,Mendes,R$ 60
+2149,Centro,Mendes,R$ 60
+2150,Cinco Lagos,Mendes,R$ 60
+2151,Morro do Mathias,Mendes,R$ 60
+2152,Coqueiros,Mendes,R$ 60
+2153,Cruzeiro,Mendes,R$ 60
+2154,Engenheiro Morsing,Mendes,R$ 60
+2155,Estação Velha,Mendes,R$ 60
+2156,Gaudência,Mendes,R$ 60
+2157,Gonzalês,Mendes,R$ 60
+2158,Grajaú,Mendes,R$ 60
+2159,Humberto Antunes,Mendes,R$ 60
+2160,Independência,Mendes,R$ 60
+2161,Jabuticabeiras,Mendes,R$ 60
+2162,Martins Costa,Mendes,R$ 60
+2163,Nova Reta,Mendes,R$ 60
+2164,Nossa Senhora Das Graças (Ventania),Mendes,R$ 60
+2165,Oscar Rudge,Mendes,R$ 60
+2166,Ponte do Rocha,Mendes,R$ 60
+2167,Santa Rita,Mendes,R$ 60
+2168,Santa Rosa,Mendes,R$ 60
+2169,Tupinambá,Mendes,R$ 60
+2170,Vila Mariana,Mendes,R$ 60
+2171,Massambará,Vassouras,R$ 60
+2172,Andrade Pinto,Vassouras,R$ 60
+2173,Cavaru,Vassouras,R$ 60
+2174,Casal,Vassouras,R$ 60
+2175,Sebastião Lacerda,Vassouras,R$ 60
+2176,Teixeira Leite,Vassouras,R$ 60
+2177,Eng Nóbrega,Vassouras,R$ 60
+2178,Estância Ouro Verde,Vassouras,R$ 60
+2179,São Sebastião dos Ferreiros,Vassouras,R$ 60
+2180,Grecco,Vassouras,R$ 60
+2181,Alto do Rio Bonito,Vassouras,R$ 60
+2182,Bracuí,Angra dos Reis,"R$ 50,00"
+2183,Vila Leopoldina,Duque de Caxias,Grátis
+2184,Praia Brava,Angra dos Reis,R$ 100
+2186,Alto Santa Rita,Caxambu,Grátis
+2187,Bairro Santa Teresa,Caxambu,Grátis
+2188,Daless Minas,Baependi,Grátis
+2189,Lavrinha,Baependi,Grátis
+2190,Baependi,Baependi,Grátis
+2191,São Lourenço Velho,São Lourenço,Grátis
+2192,Mirante,São Lourenço,Grátis
+2193,Cruzileia,Cruzília,Grátis
+2194,Residencial Haras Cruzília,Cruzília,Grátis
+2195,Centro,Cruzília,Grátis
+2196,Centro,São Lourenço,Grátis
+2197,Centro,Baependi,Grátis
+2198,Centro,Caxambu,Grátis
+2199,Centro,Tanguá,R$ 80
+2200,Vila Cortes,Tanguá,R$ 80
+2201,Mangueirinha,Tanguá,R$ 80
+2202,Ampliação,Tanguá,R$ 80
+2203,Bandeirantes,Tanguá,R$ 80
+2204,Minério,Tanguá,R$ 80
+2205,Barbosão,Tanguá,R$ 80
+2206,Pinhão,Tanguá,R$ 80
+2207,Mangueira,Tanguá,R$ 80
+2208,Lagoa Verde,Tanguá,R$ 80
+2209,Ipitangas,Tanguá,R$ 80
+2210,Posse dos Coutinhos,Tanguá,R$ 80
+2211,Bulhões,Tanguá,R$ 80
+2212,Riachão,Tanguá,R$ 80
+2213,Muriqui,Tanguá,R$ 80
+2214,Mutuapira,Tanguá,R$ 80
+2215,Campo Grande,Tanguá,R$ 80
+2216,Duques (Santo Antônio),Tanguá,R$ 80
+2217,Serra Queimada,Tanguá,R$ 80
+2218,Cancela Preta,Tanguá,R$ 80
+2219,Padre Thomas,Tanguá,R$ 80
+2220,Nossa Senhora do Amparo,Tanguá,R$ 80
+2221,Vila Santo Antônio,Tanguá,R$ 80
+2222,Tomascar,Tanguá,R$ 80
+2223,Lot. Nova Cidade,Rio Bonito,R$ 100
+2224,Boqueirão,Rio Bonito,R$ 100
+2225,Ipê,Rio Bonito,R$ 100
+2226,Centro,Rio Bonito,R$ 100
+2227,Praça Cruzeiro,Rio Bonito,R$ 100
+2228,Rio Bonito,Rio Bonito,R$ 100
+2229,Cidade Nova,Rio Bonito,R$ 100
+2230,Centro,Rio Bonito,R$ 100
+2231,Praia Grande,Mangaratiba,R$ 100
+2232,Serra do Piloto,Mangaratiba,R$ 100
+2233,Muriqui,Mangaratiba,R$ 100
+2234,Conceição de Jacareí,Mangaratiba,R$ 100
+2235,Itacuruçá,Mangaratiba,R$ 150
+2236,Califórnia,Itaguaí,Grátis
+2237,Centro,Itaguaí,Grátis
+2238,Chaperó,Itaguaí,Grátis
+2239,Coroa Grande,Itaguaí,Grátis
+2240,Engenho,Itaguaí,Grátis
+2241,Estrela do Céu,Itaguaí,Grátis
+2242,Ibituporanga (Caçador),Itaguaí,Grátis
+2243,Ilha da Madeira,Itaguaí,Grátis
+2244,Jardim América,Itaguaí,Grátis
+2245,Mazomba,Itaguaí,Grátis
+2246,Santana,Itaguaí,Grátis
+2247,Vila Geny,Itaguaí,Grátis
+2248,Vila Margarida,Itaguaí,Grátis
+2249,Vila Ibirapitanga,Itaguaí,Grátis
+2250,Piranema,Itaguaí,Grátis
+2251,Parque São Jorge,Itaguaí,Grátis
+2252,Distrito Industrial,Itaguaí,Grátis
+2253,Visconde de Itamaraty,Itaboraí,R$ 80
+2254,Pinhão,Itaboraí,R$ 80
+2255,Cantagalo,Angra dos Reis,R$ 50
+2256,Mambucaba,Perequê,R$ 100
